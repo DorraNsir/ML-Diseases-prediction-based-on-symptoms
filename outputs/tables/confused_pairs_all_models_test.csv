@@ -1,0 +1,25 @@
+true,predicted,"errors (all tuned models, test)",models making the error
+Arthritis,Osteoarthristis,2,"Decision Tree, XGBoost"
+Peptic ulcer diseae,AIDS,1,Decision Tree
+Migraine,Hypothyroidism,1,Decision Tree
+Heart attack,Bronchial Asthma,1,Decision Tree
+Impetigo,Drug Reaction,1,Decision Tree
+Allergy,AIDS,1,Decision Tree
+Fungal infection,AIDS,1,Decision Tree
+Jaundice,Alcoholic hepatitis,1,Decision Tree
+Bronchial Asthma,AIDS,1,Decision Tree
+Cervical spondylosis,AIDS,1,Decision Tree
+Hypertension,Cervical spondylosis,1,Decision Tree
+Hyperthyroidism,Hypothyroidism,1,Decision Tree
+Osteoarthristis,AIDS,1,Decision Tree
+Paralysis (brain hemorrhage),AIDS,1,Decision Tree
+Gastroenteritis,AIDS,1,Decision Tree
+Acne,Drug Reaction,1,Decision Tree
+Hypoglycemia,Hypothyroidism,1,Decision Tree
+Hepatitis C,Alcoholic hepatitis,1,Decision Tree
+Jaundice,Hepatitis D,1,Decision Tree
+Varicose veins,AIDS,1,Decision Tree
+Heart attack,Hypertension,1,XGBoost
+Migraine,Arthritis,1,XGBoost
+Jaundice,Chronic cholestasis,1,XGBoost
+Impetigo,AIDS,1,XGBoost

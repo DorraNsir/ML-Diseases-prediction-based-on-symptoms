@@ -1,0 +1,10 @@
+Model,CV accuracy,CV accuracy std,CV precision_macro,CV recall_macro,CV f1_macro,CV f1_macro std,CV f1_weighted,fit time (s)
+Baseline (most frequent),0.0329,0.0002,0.0008,0.0244,0.0016,0.0,0.0021,0.2
+Baseline (stratified random),0.0205,0.02,0.0157,0.0195,0.0157,0.0152,0.0176,0.1887
+Decision Tree,0.6961,0.0389,0.6549,0.6494,0.6262,0.0373,0.6892,0.1966
+KNN,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.1976
+SVM,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.2074
+Random Forest,1.0,0.0,1.0,1.0,1.0,0.0,1.0,2.0181
+Bernoulli NB,0.893,0.0131,0.8264,0.8689,0.8342,0.0285,0.8687,0.1632
+Logistic Regression,1.0,0.0,1.0,1.0,1.0,0.0,1.0,0.2789
+XGBoost,0.8575,0.0368,0.8058,0.8366,0.8044,0.0468,0.8371,2.297

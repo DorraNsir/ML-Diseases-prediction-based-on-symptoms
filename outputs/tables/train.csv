@@ -1,0 +1,244 @@
+Symptom_1,Symptom_2,Symptom_3,Symptom_4,Symptom_5,Symptom_6,Symptom_7,Symptom_8,Symptom_9,Symptom_10,Symptom_11,Symptom_12,Symptom_13,Symptom_14,Symptom_15,Symptom_16,Symptom_17,Disease
+itching,vomiting,fatigue,high_fever,yellowish_skin,dark_urine,abdominal_pain,,,,,,,,,,,Jaundice
+chills,fatigue,cough,high_fever,breathlessness,sweating,phlegm,chest_pain,fast_heart_rate,rusty_sputum,,,,,,,,Pneumonia
+fatigue,weight_loss,restlessness,lethargy,blurred_and_distorted_vision,obesity,excessive_hunger,increased_appetite,polyuria,,,,,,,,,Diabetes
+joint_pain,vomiting,fatigue,high_fever,yellowish_skin,dark_urine,loss_of_appetite,abdominal_pain,yellowing_of_eyes,acute_liver_failure,coma,stomach_bleeding,,,,,,Hepatitis E
+joint_pain,vomiting,fatigue,high_fever,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,acute_liver_failure,coma,stomach_bleeding,,,,,,Hepatitis E
+fatigue,yellowish_skin,nausea,yellowing_of_eyes,family_history,,,,,,,,,,,,,Hepatitis C
+itching,skin_rash,burning_micturition,spotting_urination,,,,,,,,,,,,,,Drug Reaction
+high_fever,blister,red_sore_around_nose,yellow_crust_ooze,,,,,,,,,,,,,,Impetigo
+joint_pain,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,diarrhoea,mild_fever,yellowing_of_eyes,muscle_pain,,,,,,,,hepatitis A
+joint_pain,neck_pain,knee_pain,hip_joint_pain,painful_walking,,,,,,,,,,,,,Osteoarthristis
+fatigue,cramps,bruising,obesity,swollen_legs,swollen_blood_vessels,prominent_veins_on_calf,,,,,,,,,,,Varicose veins
+vomiting,yellowish_skin,abdominal_pain,distention_of_abdomen,history_of_alcohol_consumption,fluid_overload,,,,,,,,,,,,Alcoholic hepatitis
+pain_during_bowel_movements,pain_in_anal_region,bloody_stool,irritation_in_anus,,,,,,,,,,,,,,Dimorphic hemmorhoids(piles)
+vomiting,breathlessness,sweating,chest_pain,,,,,,,,,,,,,,Heart attack
+stomach_pain,acidity,ulcers_on_tongue,vomiting,cough,chest_pain,,,,,,,,,,,,GERD
+itching,skin_rash,nodal_skin_eruptions,,,,,,,,,,,,,,,Fungal infection
+itching,skin_rash,fatigue,lethargy,high_fever,headache,mild_fever,swelled_lymph_nodes,malaise,red_spots_over_body,,,,,,,,Chicken pox
+fatigue,cramps,bruising,obesity,swollen_blood_vessels,prominent_veins_on_calf,,,,,,,,,,,,Varicose veins
+chills,vomiting,sweating,headache,nausea,diarrhoea,muscle_pain,,,,,,,,,,,Malaria
+constipation,pain_during_bowel_movements,pain_in_anal_region,irritation_in_anus,,,,,,,,,,,,,,Dimorphic hemmorhoids(piles)
+vomiting,indigestion,loss_of_appetite,abdominal_pain,passage_of_gases,internal_itching,,,,,,,,,,,,Peptic ulcer diseae
+skin_rash,chills,vomiting,fatigue,high_fever,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,malaise,muscle_pain,red_spots_over_body,,,,,Dengue
+yellowish_skin,nausea,loss_of_appetite,yellowing_of_eyes,family_history,,,,,,,,,,,,,Hepatitis C
+fatigue,weight_gain,mood_swings,lethargy,dizziness,puffy_face_and_eyes,enlarged_thyroid,brittle_nails,swollen_extremeties,depression,irritability,abnormal_menstruation,,,,,,Hypothyroidism
+fatigue,cramps,bruising,swollen_legs,swollen_blood_vessels,prominent_veins_on_calf,,,,,,,,,,,,Varicose veins
+headache,chest_pain,loss_of_balance,lack_of_concentration,,,,,,,,,,,,,,Hypertension
+skin_rash,pus_filled_pimples,blackheads,,,,,,,,,,,,,,,Acne
+weight_gain,cold_hands_and_feets,mood_swings,lethargy,dizziness,puffy_face_and_eyes,enlarged_thyroid,brittle_nails,swollen_extremeties,depression,irritability,abnormal_menstruation,,,,,,Hypothyroidism
+skin_rash,chills,joint_pain,vomiting,fatigue,high_fever,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,malaise,muscle_pain,,,,,Dengue
+indigestion,headache,blurred_and_distorted_vision,excessive_hunger,stiff_neck,depression,irritability,visual_disturbances,,,,,,,,,,Migraine
+vomiting,yellowish_skin,abdominal_pain,swelling_of_stomach,distention_of_abdomen,fluid_overload,,,,,,,,,,,,Alcoholic hepatitis
+back_pain,weakness_in_limbs,dizziness,loss_of_balance,,,,,,,,,,,,,,Cervical spondylosis
+joint_pain,vomiting,fatigue,high_fever,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,coma,stomach_bleeding,,,,,,Hepatitis E
+fatigue,nausea,loss_of_appetite,yellowing_of_eyes,family_history,,,,,,,,,,,,,Hepatitis C
+vomiting,dehydration,diarrhoea,,,,,,,,,,,,,,,Gastroenteritis
+shivering,chills,watering_from_eyes,,,,,,,,,,,,,,,Allergy
+stomach_pain,acidity,vomiting,cough,chest_pain,,,,,,,,,,,,,GERD
+chills,vomiting,fatigue,cough,high_fever,breathlessness,sweating,loss_of_appetite,mild_fever,yellowing_of_eyes,swelled_lymph_nodes,malaise,phlegm,chest_pain,blood_in_sputum,,,Tuberculosis
+skin_rash,joint_pain,skin_peeling,silver_like_dusting,inflammatory_nails,,,,,,,,,,,,,Psoriasis
+fatigue,mood_swings,weight_loss,restlessness,sweating,diarrhoea,excessive_hunger,muscle_weakness,irritability,abnormal_menstruation,,,,,,,,Hyperthyroidism
+fatigue,cold_hands_and_feets,mood_swings,lethargy,dizziness,puffy_face_and_eyes,enlarged_thyroid,brittle_nails,swollen_extremeties,depression,irritability,abnormal_menstruation,,,,,,Hypothyroidism
+skin_rash,blister,red_sore_around_nose,yellow_crust_ooze,,,,,,,,,,,,,,Impetigo
+itching,yellowish_skin,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,,,Chronic cholestasis
+joint_pain,vomiting,yellowish_skin,dark_urine,loss_of_appetite,abdominal_pain,diarrhoea,mild_fever,yellowing_of_eyes,muscle_pain,,,,,,,,hepatitis A
+joint_pain,vomiting,fatigue,high_fever,yellowish_skin,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,acute_liver_failure,coma,stomach_bleeding,,,,,,Hepatitis E
+itching,skin_rash,fatigue,lethargy,high_fever,loss_of_appetite,mild_fever,swelled_lymph_nodes,malaise,red_spots_over_body,,,,,,,,Chicken pox
+skin_rash,skin_peeling,silver_like_dusting,small_dents_in_nails,inflammatory_nails,,,,,,,,,,,,,Psoriasis
+fatigue,weight_gain,cold_hands_and_feets,mood_swings,lethargy,dizziness,enlarged_thyroid,brittle_nails,swollen_extremeties,depression,irritability,abnormal_menstruation,,,,,,Hypothyroidism
+itching,lethargy,yellowish_skin,dark_urine,loss_of_appetite,abdominal_pain,yellow_urine,yellowing_of_eyes,malaise,receiving_blood_transfusion,receiving_unsterile_injections,,,,,,,Hepatitis B
+vomiting,high_fever,sweating,headache,nausea,diarrhoea,muscle_pain,,,,,,,,,,,Malaria
+sunken_eyes,dehydration,diarrhoea,,,,,,,,,,,,,,,Gastroenteritis
+itching,skin_rash,fatigue,lethargy,headache,loss_of_appetite,mild_fever,swelled_lymph_nodes,malaise,red_spots_over_body,,,,,,,,Chicken pox
+skin_rash,joint_pain,skin_peeling,small_dents_in_nails,inflammatory_nails,,,,,,,,,,,,,Psoriasis
+chills,vomiting,fatigue,high_fever,headache,nausea,constipation,abdominal_pain,diarrhoea,toxic_look_(typhos),,,,,,,,Typhoid
+chills,vomiting,fatigue,high_fever,headache,nausea,constipation,abdominal_pain,diarrhoea,belly_pain,,,,,,,,Typhoid
+itching,fatigue,weight_loss,high_fever,yellowish_skin,dark_urine,abdominal_pain,,,,,,,,,,,Jaundice
+fatigue,cramps,obesity,swollen_legs,swollen_blood_vessels,prominent_veins_on_calf,,,,,,,,,,,,Varicose veins
+mood_swings,weight_loss,restlessness,sweating,diarrhoea,fast_heart_rate,excessive_hunger,muscle_weakness,irritability,abnormal_menstruation,,,,,,,,Hyperthyroidism
+chills,vomiting,weight_loss,cough,high_fever,breathlessness,sweating,loss_of_appetite,mild_fever,yellowing_of_eyes,swelled_lymph_nodes,malaise,phlegm,chest_pain,blood_in_sputum,,,Tuberculosis
+burning_micturition,bladder_discomfort,foul_smell_of_urine,,,,,,,,,,,,,,,Urinary tract infection
+chills,vomiting,fatigue,high_fever,nausea,constipation,abdominal_pain,diarrhoea,toxic_look_(typhos),belly_pain,,,,,,,,Typhoid
+joint_pain,vomiting,fatigue,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,,,,,,,,,,Hepatitis D
+itching,fatigue,lethargy,yellowish_skin,loss_of_appetite,abdominal_pain,yellow_urine,yellowing_of_eyes,malaise,receiving_blood_transfusion,receiving_unsterile_injections,,,,,,,Hepatitis B
+vomiting,headache,nausea,spinning_movements,unsteadiness,,,,,,,,,,,,,(vertigo) Paroymsal Positional Vertigo
+chills,vomiting,fatigue,high_fever,headache,nausea,constipation,abdominal_pain,toxic_look_(typhos),belly_pain,,,,,,,,Typhoid
+skin_rash,blackheads,scurring,,,,,,,,,,,,,,,Acne
+joint_pain,fatigue,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,Hepatitis D
+constipation,pain_during_bowel_movements,pain_in_anal_region,bloody_stool,,,,,,,,,,,,,,Dimorphic hemmorhoids(piles)
+chills,vomiting,fatigue,high_fever,headache,nausea,constipation,abdominal_pain,diarrhoea,toxic_look_(typhos),belly_pain,,,,,,,Typhoid
+back_pain,weakness_in_limbs,neck_pain,dizziness,loss_of_balance,,,,,,,,,,,,,Cervical spondylosis
+acidity,indigestion,headache,blurred_and_distorted_vision,excessive_hunger,stiff_neck,depression,irritability,visual_disturbances,,,,,,,,,Migraine
+vomiting,headache,altered_sensorium,,,,,,,,,,,,,,,Paralysis (brain hemorrhage)
+joint_pain,vomiting,fatigue,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,acute_liver_failure,coma,stomach_bleeding,,,,,,Hepatitis E
+vomiting,headache,weakness_of_one_body_side,altered_sensorium,,,,,,,,,,,,,,Paralysis (brain hemorrhage)
+cough,high_fever,breathlessness,family_history,mucoid_sputum,,,,,,,,,,,,,Bronchial Asthma
+skin_rash,joint_pain,skin_peeling,silver_like_dusting,small_dents_in_nails,inflammatory_nails,,,,,,,,,,,,Psoriasis
+chills,vomiting,fatigue,weight_loss,cough,high_fever,breathlessness,sweating,loss_of_appetite,mild_fever,yellowing_of_eyes,swelled_lymph_nodes,malaise,phlegm,chest_pain,blood_in_sputum,,Tuberculosis
+skin_rash,pus_filled_pimples,blackheads,scurring,,,,,,,,,,,,,,Acne
+itching,skin_rash,fatigue,lethargy,high_fever,headache,loss_of_appetite,mild_fever,malaise,red_spots_over_body,,,,,,,,Chicken pox
+chills,vomiting,high_fever,headache,nausea,diarrhoea,muscle_pain,,,,,,,,,,,Malaria
+itching,vomiting,weight_loss,high_fever,yellowish_skin,dark_urine,abdominal_pain,,,,,,,,,,,Jaundice
+burning_micturition,bladder_discomfort,continuous_feel_of_urine,,,,,,,,,,,,,,,Urinary tract infection
+skin_rash,chills,joint_pain,vomiting,fatigue,high_fever,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,muscle_pain,red_spots_over_body,,,,,Dengue
+itching,skin_rash,fatigue,high_fever,headache,loss_of_appetite,mild_fever,swelled_lymph_nodes,malaise,red_spots_over_body,,,,,,,,Chicken pox
+vomiting,headache,spinning_movements,loss_of_balance,unsteadiness,,,,,,,,,,,,,(vertigo) Paroymsal Positional Vertigo
+breathlessness,sweating,chest_pain,,,,,,,,,,,,,,,Heart attack
+headache,chest_pain,dizziness,loss_of_balance,,,,,,,,,,,,,,Hypertension
+back_pain,weakness_in_limbs,neck_pain,dizziness,,,,,,,,,,,,,,Cervical spondylosis
+itching,vomiting,fatigue,weight_loss,high_fever,dark_urine,abdominal_pain,,,,,,,,,,,Jaundice
+skin_rash,high_fever,red_sore_around_nose,yellow_crust_ooze,,,,,,,,,,,,,,Impetigo
+itching,fatigue,lethargy,yellowish_skin,dark_urine,loss_of_appetite,yellow_urine,yellowing_of_eyes,malaise,receiving_blood_transfusion,receiving_unsterile_injections,,,,,,,Hepatitis B
+muscle_wasting,high_fever,extra_marital_contacts,,,,,,,,,,,,,,,AIDS
+patches_in_throat,high_fever,extra_marital_contacts,,,,,,,,,,,,,,,AIDS
+itching,skin_rash,nodal_skin_eruptions,dischromic_patches,,,,,,,,,,,,,,Fungal infection
+vomiting,fatigue,anxiety,sweating,headache,nausea,blurred_and_distorted_vision,excessive_hunger,drying_and_tingling_lips,slurred_speech,irritability,palpitations,,,,,,Hypoglycemia
+fatigue,mood_swings,weight_loss,restlessness,diarrhoea,fast_heart_rate,excessive_hunger,muscle_weakness,irritability,abnormal_menstruation,,,,,,,,Hyperthyroidism
+joint_pain,vomiting,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,mild_fever,yellowing_of_eyes,muscle_pain,,,,,,,,hepatitis A
+vomiting,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,diarrhoea,mild_fever,yellowing_of_eyes,muscle_pain,,,,,,,,hepatitis A
+muscle_weakness,stiff_neck,swelling_joints,movement_stiffness,,,,,,,,,,,,,,Arthritis
+fatigue,yellowish_skin,loss_of_appetite,yellowing_of_eyes,family_history,,,,,,,,,,,,,Hepatitis C
+continuous_sneezing,chills,fatigue,cough,high_fever,headache,swelled_lymph_nodes,malaise,phlegm,throat_irritation,redness_of_eyes,sinus_pressure,runny_nose,congestion,chest_pain,loss_of_smell,muscle_pain,Common Cold
+vomiting,sunken_eyes,dehydration,diarrhoea,,,,,,,,,,,,,,Gastroenteritis
+chills,vomiting,high_fever,sweating,headache,nausea,diarrhoea,muscle_pain,,,,,,,,,,Malaria
+acidity,indigestion,headache,blurred_and_distorted_vision,stiff_neck,depression,irritability,visual_disturbances,,,,,,,,,,Migraine
+chills,fatigue,cough,high_fever,headache,swelled_lymph_nodes,malaise,phlegm,throat_irritation,redness_of_eyes,sinus_pressure,runny_nose,congestion,chest_pain,loss_of_smell,muscle_pain,,Common Cold
+fatigue,high_fever,breathlessness,family_history,mucoid_sputum,,,,,,,,,,,,,Bronchial Asthma
+fatigue,anxiety,sweating,headache,nausea,blurred_and_distorted_vision,excessive_hunger,drying_and_tingling_lips,slurred_speech,irritability,palpitations,,,,,,,Hypoglycemia
+itching,vomiting,yellowish_skin,nausea,loss_of_appetite,yellowing_of_eyes,,,,,,,,,,,,Chronic cholestasis
+itching,fatigue,lethargy,yellowish_skin,dark_urine,loss_of_appetite,abdominal_pain,yellow_urine,yellowing_of_eyes,malaise,receiving_blood_transfusion,receiving_unsterile_injections,,,,,,Hepatitis B
+vomiting,sweating,chest_pain,,,,,,,,,,,,,,,Heart attack
+joint_pain,vomiting,yellowish_skin,dark_urine,nausea,loss_of_appetite,diarrhoea,mild_fever,yellowing_of_eyes,muscle_pain,,,,,,,,hepatitis A
+vomiting,indigestion,loss_of_appetite,passage_of_gases,internal_itching,,,,,,,,,,,,,Peptic ulcer diseae
+continuous_sneezing,shivering,chills,watering_from_eyes,,,,,,,,,,,,,,Allergy
+itching,fatigue,yellowish_skin,dark_urine,loss_of_appetite,abdominal_pain,yellow_urine,yellowing_of_eyes,malaise,receiving_blood_transfusion,receiving_unsterile_injections,,,,,,,Hepatitis B
+continuous_sneezing,chills,fatigue,cough,headache,swelled_lymph_nodes,malaise,phlegm,throat_irritation,redness_of_eyes,sinus_pressure,runny_nose,congestion,chest_pain,loss_of_smell,muscle_pain,,Common Cold
+fatigue,cough,high_fever,breathlessness,sweating,malaise,phlegm,chest_pain,fast_heart_rate,rusty_sputum,,,,,,,,Pneumonia
+continuous_sneezing,chills,fatigue,cough,high_fever,headache,swelled_lymph_nodes,phlegm,throat_irritation,redness_of_eyes,sinus_pressure,runny_nose,congestion,chest_pain,loss_of_smell,muscle_pain,,Common Cold
+burning_micturition,foul_smell_of_urine,continuous_feel_of_urine,,,,,,,,,,,,,,,Urinary tract infection
+joint_pain,vomiting,fatigue,high_fever,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,acute_liver_failure,coma,stomach_bleeding,,,,,Hepatitis E
+joint_pain,vomiting,yellowish_skin,dark_urine,nausea,abdominal_pain,diarrhoea,mild_fever,yellowing_of_eyes,muscle_pain,,,,,,,,hepatitis A
+fatigue,weight_loss,restlessness,lethargy,irregular_sugar_level,obesity,excessive_hunger,increased_appetite,polyuria,,,,,,,,,Diabetes
+acidity,indigestion,headache,blurred_and_distorted_vision,excessive_hunger,stiff_neck,irritability,visual_disturbances,,,,,,,,,,Migraine
+muscle_wasting,patches_in_throat,extra_marital_contacts,,,,,,,,,,,,,,,AIDS
+vomiting,sunken_eyes,dehydration,,,,,,,,,,,,,,,Gastroenteritis
+muscle_wasting,patches_in_throat,high_fever,,,,,,,,,,,,,,,AIDS
+skin_rash,joint_pain,skin_peeling,silver_like_dusting,small_dents_in_nails,,,,,,,,,,,,,Psoriasis
+constipation,pain_in_anal_region,bloody_stool,irritation_in_anus,,,,,,,,,,,,,,Dimorphic hemmorhoids(piles)
+acidity,indigestion,headache,blurred_and_distorted_vision,excessive_hunger,depression,irritability,visual_disturbances,,,,,,,,,,Migraine
+itching,vomiting,fatigue,weight_loss,high_fever,yellowish_skin,dark_urine,,,,,,,,,,,Jaundice
+chest_pain,dizziness,loss_of_balance,lack_of_concentration,,,,,,,,,,,,,,Hypertension
+back_pain,neck_pain,dizziness,loss_of_balance,,,,,,,,,,,,,,Cervical spondylosis
+fatigue,mood_swings,restlessness,sweating,diarrhoea,fast_heart_rate,excessive_hunger,muscle_weakness,irritability,abnormal_menstruation,,,,,,,,Hyperthyroidism
+joint_pain,vomiting,fatigue,yellowish_skin,dark_urine,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,Hepatitis D
+acidity,indigestion,blurred_and_distorted_vision,excessive_hunger,stiff_neck,depression,irritability,visual_disturbances,,,,,,,,,,Migraine
+fatigue,bruising,obesity,swollen_legs,swollen_blood_vessels,prominent_veins_on_calf,,,,,,,,,,,,Varicose veins
+chills,vomiting,fatigue,weight_loss,high_fever,breathlessness,sweating,loss_of_appetite,mild_fever,yellowing_of_eyes,swelled_lymph_nodes,malaise,phlegm,chest_pain,blood_in_sputum,,,Tuberculosis
+joint_pain,neck_pain,knee_pain,swelling_joints,painful_walking,,,,,,,,,,,,,Osteoarthristis
+joint_pain,vomiting,fatigue,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,Hepatitis D
+constipation,pain_during_bowel_movements,bloody_stool,irritation_in_anus,,,,,,,,,,,,,,Dimorphic hemmorhoids(piles)
+continuous_sneezing,chills,fatigue,cough,high_fever,headache,malaise,phlegm,throat_irritation,redness_of_eyes,sinus_pressure,runny_nose,congestion,chest_pain,loss_of_smell,muscle_pain,,Common Cold
+indigestion,loss_of_appetite,abdominal_pain,passage_of_gases,internal_itching,,,,,,,,,,,,,Peptic ulcer diseae
+itching,vomiting,yellowish_skin,nausea,abdominal_pain,yellowing_of_eyes,,,,,,,,,,,,Chronic cholestasis
+itching,vomiting,yellowish_skin,nausea,loss_of_appetite,abdominal_pain,,,,,,,,,,,,Chronic cholestasis
+fatigue,weight_loss,restlessness,lethargy,irregular_sugar_level,blurred_and_distorted_vision,obesity,increased_appetite,polyuria,,,,,,,,,Diabetes
+neck_pain,knee_pain,hip_joint_pain,swelling_joints,painful_walking,,,,,,,,,,,,,Osteoarthristis
+fatigue,weight_gain,cold_hands_and_feets,lethargy,dizziness,puffy_face_and_eyes,enlarged_thyroid,brittle_nails,swollen_extremeties,depression,irritability,abnormal_menstruation,,,,,,Hypothyroidism
+continuous_sneezing,fatigue,cough,high_fever,headache,swelled_lymph_nodes,malaise,phlegm,throat_irritation,redness_of_eyes,sinus_pressure,runny_nose,congestion,chest_pain,loss_of_smell,muscle_pain,,Common Cold
+acidity,headache,blurred_and_distorted_vision,excessive_hunger,stiff_neck,depression,irritability,visual_disturbances,,,,,,,,,,Migraine
+fatigue,weight_gain,cold_hands_and_feets,mood_swings,lethargy,dizziness,puffy_face_and_eyes,enlarged_thyroid,brittle_nails,swollen_extremeties,depression,irritability,abnormal_menstruation,,,,,Hypothyroidism
+fatigue,cough,high_fever,breathlessness,mucoid_sputum,,,,,,,,,,,,,Bronchial Asthma
+fatigue,cramps,bruising,obesity,swollen_legs,prominent_veins_on_calf,,,,,,,,,,,,Varicose veins
+chills,vomiting,fatigue,weight_loss,cough,breathlessness,sweating,loss_of_appetite,mild_fever,yellowing_of_eyes,swelled_lymph_nodes,malaise,phlegm,chest_pain,blood_in_sputum,,,Tuberculosis
+chills,fatigue,high_fever,breathlessness,sweating,malaise,phlegm,chest_pain,fast_heart_rate,rusty_sputum,,,,,,,,Pneumonia
+vomiting,indigestion,loss_of_appetite,abdominal_pain,passage_of_gases,,,,,,,,,,,,,Peptic ulcer diseae
+itching,vomiting,yellowish_skin,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,,,Chronic cholestasis
+fatigue,weight_loss,restlessness,lethargy,irregular_sugar_level,blurred_and_distorted_vision,excessive_hunger,increased_appetite,polyuria,,,,,,,,,Diabetes
+muscle_weakness,stiff_neck,swelling_joints,movement_stiffness,painful_walking,,,,,,,,,,,,,Arthritis
+vomiting,fatigue,weight_loss,cough,high_fever,breathlessness,sweating,loss_of_appetite,mild_fever,yellowing_of_eyes,swelled_lymph_nodes,malaise,phlegm,chest_pain,blood_in_sputum,,,Tuberculosis
+vomiting,headache,nausea,loss_of_balance,unsteadiness,,,,,,,,,,,,,(vertigo) Paroymsal Positional Vertigo
+fatigue,weight_loss,restlessness,sweating,diarrhoea,fast_heart_rate,excessive_hunger,muscle_weakness,irritability,abnormal_menstruation,,,,,,,,Hyperthyroidism
+vomiting,headache,weakness_of_one_body_side,,,,,,,,,,,,,,,Paralysis (brain hemorrhage)
+vomiting,nausea,spinning_movements,loss_of_balance,unsteadiness,,,,,,,,,,,,,(vertigo) Paroymsal Positional Vertigo
+headache,nausea,spinning_movements,loss_of_balance,unsteadiness,,,,,,,,,,,,,(vertigo) Paroymsal Positional Vertigo
+fatigue,mood_swings,weight_loss,restlessness,sweating,fast_heart_rate,excessive_hunger,muscle_weakness,irritability,abnormal_menstruation,,,,,,,,Hyperthyroidism
+skin_rash,chills,joint_pain,vomiting,fatigue,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,malaise,muscle_pain,red_spots_over_body,,,,,Dengue
+headache,chest_pain,dizziness,lack_of_concentration,,,,,,,,,,,,,,Hypertension
+chills,fatigue,weight_loss,cough,high_fever,breathlessness,sweating,loss_of_appetite,mild_fever,yellowing_of_eyes,swelled_lymph_nodes,malaise,phlegm,chest_pain,blood_in_sputum,,,Tuberculosis
+joint_pain,vomiting,fatigue,yellowish_skin,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,Hepatitis D
+continuous_sneezing,shivering,chills,,,,,,,,,,,,,,,Allergy
+skin_rash,chills,joint_pain,vomiting,fatigue,high_fever,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,malaise,muscle_pain,red_spots_over_body,,,,Dengue
+continuous_sneezing,shivering,watering_from_eyes,,,,,,,,,,,,,,,Allergy
+chills,fatigue,cough,high_fever,sweating,malaise,phlegm,chest_pain,fast_heart_rate,rusty_sputum,,,,,,,,Pneumonia
+vomiting,abdominal_pain,swelling_of_stomach,distention_of_abdomen,history_of_alcohol_consumption,fluid_overload,,,,,,,,,,,,Alcoholic hepatitis
+chills,vomiting,high_fever,sweating,headache,diarrhoea,muscle_pain,,,,,,,,,,,Malaria
+fatigue,cough,high_fever,breathlessness,family_history,,,,,,,,,,,,,Bronchial Asthma
+muscle_weakness,stiff_neck,movement_stiffness,painful_walking,,,,,,,,,,,,,,Arthritis
+chills,vomiting,fatigue,high_fever,headache,nausea,constipation,diarrhoea,toxic_look_(typhos),belly_pain,,,,,,,,Typhoid
+skin_rash,chills,joint_pain,vomiting,fatigue,high_fever,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,malaise,red_spots_over_body,,,,,Dengue
+vomiting,indigestion,abdominal_pain,passage_of_gases,internal_itching,,,,,,,,,,,,,Peptic ulcer diseae
+vomiting,fatigue,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,Hepatitis D
+itching,skin_rash,stomach_pain,burning_micturition,,,,,,,,,,,,,,Drug Reaction
+continuous_sneezing,chills,cough,high_fever,headache,swelled_lymph_nodes,malaise,phlegm,throat_irritation,redness_of_eyes,sinus_pressure,runny_nose,congestion,chest_pain,loss_of_smell,muscle_pain,,Common Cold
+pus_filled_pimples,blackheads,scurring,,,,,,,,,,,,,,,Acne
+joint_pain,neck_pain,hip_joint_pain,swelling_joints,painful_walking,,,,,,,,,,,,,Osteoarthristis
+fatigue,restlessness,lethargy,irregular_sugar_level,blurred_and_distorted_vision,obesity,excessive_hunger,increased_appetite,polyuria,,,,,,,,,Diabetes
+vomiting,fatigue,anxiety,sweating,nausea,blurred_and_distorted_vision,excessive_hunger,drying_and_tingling_lips,slurred_speech,irritability,palpitations,,,,,,,Hypoglycemia
+skin_rash,high_fever,blister,red_sore_around_nose,,,,,,,,,,,,,,Impetigo
+skin_rash,nodal_skin_eruptions,dischromic_patches,,,,,,,,,,,,,,,Fungal infection
+joint_pain,vomiting,fatigue,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,Hepatitis D
+skin_rash,joint_pain,silver_like_dusting,small_dents_in_nails,inflammatory_nails,,,,,,,,,,,,,Psoriasis
+bladder_discomfort,foul_smell_of_urine,continuous_feel_of_urine,,,,,,,,,,,,,,,Urinary tract infection
+joint_pain,knee_pain,hip_joint_pain,swelling_joints,painful_walking,,,,,,,,,,,,,Osteoarthristis
+headache,chest_pain,dizziness,loss_of_balance,lack_of_concentration,,,,,,,,,,,,,Hypertension
+vomiting,yellowish_skin,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,,,,,,,,,,,,Chronic cholestasis
+headache,weakness_of_one_body_side,altered_sensorium,,,,,,,,,,,,,,,Paralysis (brain hemorrhage)
+fatigue,yellowish_skin,nausea,loss_of_appetite,yellowing_of_eyes,,,,,,,,,,,,,Hepatitis C
+stiff_neck,swelling_joints,movement_stiffness,painful_walking,,,,,,,,,,,,,,Arthritis
+stomach_pain,ulcers_on_tongue,vomiting,cough,chest_pain,,,,,,,,,,,,,GERD
+vomiting,fatigue,weight_loss,high_fever,yellowish_skin,dark_urine,abdominal_pain,,,,,,,,,,,Jaundice
+itching,fatigue,lethargy,yellowish_skin,dark_urine,abdominal_pain,yellow_urine,yellowing_of_eyes,malaise,receiving_blood_transfusion,receiving_unsterile_injections,,,,,,,Hepatitis B
+vomiting,yellowish_skin,abdominal_pain,swelling_of_stomach,distention_of_abdomen,history_of_alcohol_consumption,,,,,,,,,,,,Alcoholic hepatitis
+skin_rash,chills,joint_pain,fatigue,high_fever,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,malaise,muscle_pain,red_spots_over_body,,,,,Dengue
+joint_pain,vomiting,high_fever,yellowish_skin,dark_urine,nausea,loss_of_appetite,abdominal_pain,yellowing_of_eyes,acute_liver_failure,coma,stomach_bleeding,,,,,,Hepatitis E
+joint_pain,neck_pain,knee_pain,hip_joint_pain,swelling_joints,painful_walking,,,,,,,,,,,,Osteoarthristis
+itching,fatigue,lethargy,yellowish_skin,dark_urine,loss_of_appetite,abdominal_pain,yellowing_of_eyes,malaise,receiving_blood_transfusion,receiving_unsterile_injections,,,,,,,Hepatitis B
+muscle_weakness,stiff_neck,swelling_joints,painful_walking,,,,,,,,,,,,,,Arthritis
+weight_loss,restlessness,lethargy,irregular_sugar_level,blurred_and_distorted_vision,obesity,excessive_hunger,increased_appetite,polyuria,,,,,,,,,Diabetes
+itching,skin_rash,dischromic_patches,,,,,,,,,,,,,,,Fungal infection
+chills,fatigue,cough,high_fever,breathlessness,sweating,malaise,phlegm,chest_pain,fast_heart_rate,rusty_sputum,,,,,,,Pneumonia
+vomiting,fatigue,anxiety,headache,nausea,blurred_and_distorted_vision,excessive_hunger,drying_and_tingling_lips,slurred_speech,irritability,palpitations,,,,,,,Hypoglycemia
+chills,high_fever,sweating,headache,nausea,diarrhoea,muscle_pain,,,,,,,,,,,Malaria
+stomach_pain,acidity,ulcers_on_tongue,vomiting,cough,,,,,,,,,,,,,GERD
+itching,skin_rash,fatigue,lethargy,high_fever,headache,loss_of_appetite,mild_fever,swelled_lymph_nodes,malaise,red_spots_over_body,,,,,,,Chicken pox
+acidity,indigestion,headache,excessive_hunger,stiff_neck,depression,irritability,visual_disturbances,,,,,,,,,,Migraine
+skin_rash,stomach_pain,burning_micturition,spotting_urination,,,,,,,,,,,,,,Drug Reaction
+itching,fatigue,lethargy,high_fever,headache,loss_of_appetite,mild_fever,swelled_lymph_nodes,malaise,red_spots_over_body,,,,,,,,Chicken pox
+acidity,ulcers_on_tongue,vomiting,cough,chest_pain,,,,,,,,,,,,,GERD
+vomiting,yellowish_skin,abdominal_pain,swelling_of_stomach,history_of_alcohol_consumption,fluid_overload,,,,,,,,,,,,Alcoholic hepatitis
+chills,fatigue,cough,high_fever,breathlessness,sweating,malaise,chest_pain,fast_heart_rate,rusty_sputum,,,,,,,,Pneumonia
+vomiting,loss_of_appetite,abdominal_pain,passage_of_gases,internal_itching,,,,,,,,,,,,,Peptic ulcer diseae
+vomiting,fatigue,sweating,headache,nausea,blurred_and_distorted_vision,excessive_hunger,drying_and_tingling_lips,slurred_speech,irritability,palpitations,,,,,,,Hypoglycemia
+skin_rash,high_fever,blister,red_sore_around_nose,yellow_crust_ooze,,,,,,,,,,,,,Impetigo
+vomiting,fatigue,anxiety,sweating,headache,blurred_and_distorted_vision,excessive_hunger,drying_and_tingling_lips,slurred_speech,irritability,palpitations,,,,,,,Hypoglycemia
+chills,fatigue,cough,high_fever,breathlessness,malaise,phlegm,chest_pain,fast_heart_rate,rusty_sputum,,,,,,,,Pneumonia
+weakness_in_limbs,neck_pain,dizziness,loss_of_balance,,,,,,,,,,,,,,Cervical spondylosis
+itching,vomiting,fatigue,weight_loss,high_fever,yellowish_skin,dark_urine,abdominal_pain,,,,,,,,,,Jaundice
+itching,stomach_pain,burning_micturition,spotting_urination,,,,,,,,,,,,,,Drug Reaction
+stomach_pain,acidity,ulcers_on_tongue,vomiting,chest_pain,,,,,,,,,,,,,GERD
+fatigue,yellowish_skin,nausea,loss_of_appetite,yellowing_of_eyes,family_history,,,,,,,,,,,,Hepatitis C
+skin_rash,joint_pain,vomiting,fatigue,high_fever,headache,nausea,loss_of_appetite,pain_behind_the_eyes,back_pain,malaise,muscle_pain,red_spots_over_body,,,,,Dengue
+joint_pain,vomiting,fatigue,yellowish_skin,dark_urine,nausea,abdominal_pain,yellowing_of_eyes,,,,,,,,,,Hepatitis D
+itching,skin_rash,lethargy,high_fever,headache,loss_of_appetite,mild_fever,swelled_lymph_nodes,malaise,red_spots_over_body,,,,,,,,Chicken pox
+fatigue,mood_swings,weight_loss,restlessness,sweating,diarrhoea,fast_heart_rate,muscle_weakness,irritability,abnormal_menstruation,,,,,,,,Hyperthyroidism
+vomiting,breathlessness,sweating,,,,,,,,,,,,,,,Heart attack
+fatigue,weight_loss,restlessness,irregular_sugar_level,blurred_and_distorted_vision,obesity,excessive_hunger,increased_appetite,polyuria,,,,,,,,,Diabetes
+vomiting,headache,nausea,spinning_movements,loss_of_balance,,,,,,,,,,,,,(vertigo) Paroymsal Positional Vertigo
+itching,skin_rash,stomach_pain,spotting_urination,,,,,,,,,,,,,,Drug Reaction
+chills,vomiting,fatigue,high_fever,headache,nausea,abdominal_pain,diarrhoea,toxic_look_(typhos),belly_pain,,,,,,,,Typhoid
+vomiting,yellowish_skin,swelling_of_stomach,distention_of_abdomen,history_of_alcohol_consumption,fluid_overload,,,,,,,,,,,,Alcoholic hepatitis
+vomiting,anxiety,sweating,headache,nausea,blurred_and_distorted_vision,excessive_hunger,drying_and_tingling_lips,slurred_speech,irritability,palpitations,,,,,,,Hypoglycemia
+fatigue,cough,high_fever,breathlessness,family_history,mucoid_sputum,,,,,,,,,,,,Bronchial Asthma
+joint_pain,vomiting,dark_urine,nausea,loss_of_appetite,abdominal_pain,diarrhoea,mild_fever,yellowing_of_eyes,muscle_pain,,,,,,,,hepatitis A
+fatigue,cough,breathlessness,family_history,mucoid_sputum,,,,,,,,,,,,,Bronchial Asthma

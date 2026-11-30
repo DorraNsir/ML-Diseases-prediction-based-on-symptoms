@@ -1,0 +1,13 @@
+,value
+Original dataset,"4,920 records x 18 columns (17 symptom columns, 41 diseases)"
+Missing values,"structural (right-padded empty positions, 0 gaps); encoded as symptom absence, no imputation, no column dropped"
+Duplicates,"4,616 removed (93.82 %); 0 order-only duplicates; 0 label conflicts"
+Cleaned dataset,"304 unique records, 41 diseases (5–10 per class, imbalance ratio 2.0)"
+Encoded features,"131 binary symptom indicators (nb_symptoms redundant, not used)"
+Train / test,"243 / 61 (stratified 80/20, seed 0)"
+Validation,4-fold stratified CV repeated 5 times (20 fits)
+Models evaluated,"Decision Tree, KNN, SVM, Random Forest, Bernoulli NB, Logistic Regression, XGBoost + 2 dummy baselines"
+Best cross-validation model,"Bernoulli NB {'alpha': 0.01, 'fit_prior': True} (CV macro F1 1.0, CV accuracy 1.0)"
+Held-out test performance,"accuracy 1.0, macro F1 1.0, weighted F1 1.0"
+Leakage check,split before deduplication: 100.0 % of test rows seen in training
+Class balancing (Section 11A),"mild imbalance (IR 2.0); beneficial with default parameters for Bernoulli NB, Decision Tree, XGBoost; after equal-budget tuning for Decision Tree, XGBoost; final selection unchanged; not retained in the final pipeline"

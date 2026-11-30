@@ -1,0 +1,17 @@
+model,balancing,train rows/fold,CV acc,CV macroF1,sd
+Decision Tree,none,182.25,0.6961,0.6262,0.0373
+Decision Tree,class weights,182.25,0.6806,0.6108,0.0534
+Decision Tree,random oversampling,246.0,0.6888,0.6217,0.0444
+Decision Tree,random undersampling,123.0,0.7564,0.7118,0.0516
+XGBoost,none,182.25,0.8649,0.8123,0.0516
+XGBoost,class weights,182.25,0.9276,0.899,0.0303
+XGBoost,random oversampling,246.0,0.9102,0.881,0.0346
+XGBoost,random undersampling,123.0,0.8699,0.8156,0.0367
+Bernoulli NB (alpha=1),none,182.25,0.893,0.8342,0.0285
+Bernoulli NB (alpha=1),class weights,182.25,1.0,1.0,0.0
+Bernoulli NB (alpha=1),random oversampling,246.0,1.0,1.0,0.0
+Bernoulli NB (alpha=1),random undersampling,123.0,1.0,1.0,0.0
+Logistic Regression,none,182.25,1.0,1.0,0.0
+Logistic Regression,class weights,182.25,1.0,1.0,0.0
+Logistic Regression,random oversampling,246.0,1.0,1.0,0.0
+Logistic Regression,random undersampling,123.0,1.0,1.0,0.0

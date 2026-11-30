@@ -1,0 +1,35 @@
+setting,Model,strategy,training rows / fold,CV accuracy,CV macro F1,CV macro F1 std,Δ macro F1 vs none,Δ std,folds better / equal / worse,verdict
+default hyperparameters,Decision Tree,none,182.25,0.69615,0.6262,0.03727,0.0,0.0,0 / 20 / 0,reference
+default hyperparameters,Decision Tree,class_weight,182.25,0.68063,0.61081,0.05338,-0.01539,0.05841,8 / 0 / 12,harmful
+default hyperparameters,Decision Tree,random_undersampling,123.0,0.7291,0.67642,0.04746,0.05022,0.05178,15 / 0 / 5,beneficial
+default hyperparameters,Decision Tree,random_oversampling,246.0,0.68963,0.62149,0.04462,-0.00471,0.04624,10 / 0 / 10,no meaningful change
+default hyperparameters,Decision Tree,smoten,246.0,0.6888,0.62239,0.04517,-0.00381,0.04611,10 / 0 / 10,no meaningful change
+default hyperparameters,KNN,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference
+default hyperparameters,KNN,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,KNN,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,KNN,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,SVM,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference
+default hyperparameters,SVM,class_weight,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,SVM,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,SVM,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,SVM,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Random Forest,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference
+default hyperparameters,Random Forest,class_weight,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Random Forest,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Random Forest,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Random Forest,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Bernoulli NB,none,182.25,0.89302,0.83425,0.02847,0.0,0.0,0 / 20 / 0,reference
+default hyperparameters,Bernoulli NB,class_weight,182.25,1.0,1.0,0.0,0.16575,0.02847,20 / 0 / 0,beneficial
+default hyperparameters,Bernoulli NB,random_undersampling,123.0,1.0,1.0,0.0,0.16575,0.02847,20 / 0 / 0,beneficial
+default hyperparameters,Bernoulli NB,random_oversampling,246.0,1.0,1.0,0.0,0.16575,0.02847,20 / 0 / 0,beneficial
+default hyperparameters,Bernoulli NB,smoten,246.0,1.0,1.0,0.0,0.16575,0.02847,20 / 0 / 0,beneficial
+default hyperparameters,Logistic Regression,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference
+default hyperparameters,Logistic Regression,class_weight,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Logistic Regression,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Logistic Regression,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,Logistic Regression,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change
+default hyperparameters,XGBoost,none,182.25,0.85754,0.80439,0.04678,0.0,0.0,0 / 20 / 0,reference
+default hyperparameters,XGBoost,class_weight,182.25,0.92428,0.89593,0.03101,0.09154,0.03559,20 / 0 / 0,beneficial
+default hyperparameters,XGBoost,random_undersampling,123.0,0.85429,0.79787,0.04477,-0.00652,0.06531,7 / 0 / 13,no meaningful change
+default hyperparameters,XGBoost,random_oversampling,246.0,0.90366,0.8735,0.03813,0.0691,0.03125,20 / 0 / 0,beneficial
+default hyperparameters,XGBoost,smoten,246.0,0.92089,0.89374,0.03592,0.08935,0.03863,20 / 0 / 0,beneficial

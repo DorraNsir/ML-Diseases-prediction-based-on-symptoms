@@ -1,0 +1,7 @@
+Model,CV accuracy,CV f1_macro,CV f1_macro std
+Decision Tree | nb_symptoms=no,0.6961,0.6262,0.0373
+Decision Tree | nb_symptoms=yes,0.6888,0.6138,0.0427
+KNN | nb_symptoms=no,1.0,1.0,0.0
+KNN | nb_symptoms=yes,1.0,1.0,0.0
+Logistic Regression | nb_symptoms=no,1.0,1.0,0.0
+Logistic Regression | nb_symptoms=yes,1.0,1.0,0.0

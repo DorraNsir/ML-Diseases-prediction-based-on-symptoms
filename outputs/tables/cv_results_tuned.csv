@@ -1,0 +1,8 @@
+Model,CV accuracy,CV accuracy std,CV precision_macro,CV precision_macro std,CV recall_macro,CV recall_macro std,CV f1_macro,CV f1_macro std,CV f1_weighted,CV f1_weighted std,Best parameters,combinations,search time (s)
+Decision Tree,0.6961475409836064,0.040220760142222915,0.6619831421965567,0.04229178569733653,0.6481707317073171,0.04176272884431162,0.6311096356218308,0.04055418038293134,0.6940761915679949,0.03570674387550852,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 2}",16,1.7
+KNN,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,"{'metric': 'euclidean', 'n_neighbors': 1, 'weights': 'uniform'}",24,2.6
+SVM,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,"{'C': 1, 'kernel': 'linear'}",13,1.8
+Random Forest,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,"{'class_weight': None, 'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 200}",16,32.8
+Bernoulli NB,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,"{'alpha': 0.01, 'fit_prior': True}",8,0.9
+Logistic Regression,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,"{'C': 0.1, 'class_weight': 'balanced'}",8,1.5
+XGBoost,0.864931693989071,0.041906215899935255,0.8119425087108014,0.05237442136753264,0.8439024390243904,0.045727642095738236,0.8123780487804877,0.0516241717550273,0.8449387522768671,0.046751910836070096,"{'learning_rate': 0.3, 'max_depth': 3, 'min_child_weight': 1, 'n_estimators': 100}",24,49.7

@@ -1,0 +1,821 @@
+disease A,disease B,Jaccard,shared symptoms
+Hepatitis D,Hepatitis E,0.6923,"abdominal_pain, dark_urine, fatigue, joint_pain, loss_of_appetite, nausea, vomiting, yellowing_of_eyes, yellowish_skin"
+Hepatitis D,hepatitis A,0.6667,"abdominal_pain, dark_urine, joint_pain, loss_of_appetite, nausea, vomiting, yellowing_of_eyes, yellowish_skin"
+Chronic cholestasis,Hepatitis D,0.6,"abdominal_pain, loss_of_appetite, nausea, vomiting, yellowing_of_eyes, yellowish_skin"
+Chronic cholestasis,hepatitis A,0.5,"abdominal_pain, loss_of_appetite, nausea, vomiting, yellowing_of_eyes, yellowish_skin"
+Hepatitis C,Hepatitis D,0.5,"fatigue, loss_of_appetite, nausea, yellowing_of_eyes, yellowish_skin"
+Hepatitis E,hepatitis A,0.5,"abdominal_pain, dark_urine, joint_pain, loss_of_appetite, nausea, vomiting, yellowing_of_eyes, yellowish_skin"
+Pneumonia,Tuberculosis,0.5,"breathlessness, chest_pain, chills, cough, fatigue, high_fever, malaise, phlegm, sweating"
+Malaria,Typhoid,0.4615,"chills, diarrhoea, headache, high_fever, nausea, vomiting"
+Chronic cholestasis,Hepatitis C,0.4444,"loss_of_appetite, nausea, yellowing_of_eyes, yellowish_skin"
+Chronic cholestasis,Hepatitis E,0.4286,"abdominal_pain, loss_of_appetite, nausea, vomiting, yellowing_of_eyes, yellowish_skin"
+Hepatitis D,Jaundice,0.4167,"abdominal_pain, dark_urine, fatigue, vomiting, yellowish_skin"
+Hepatitis E,Jaundice,0.4,"abdominal_pain, dark_urine, fatigue, high_fever, vomiting, yellowish_skin"
+Hepatitis B,Hepatitis D,0.4,"abdominal_pain, dark_urine, fatigue, loss_of_appetite, yellowing_of_eyes, yellowish_skin"
+Chicken pox,Dengue,0.3889,"fatigue, headache, high_fever, loss_of_appetite, malaise, red_spots_over_body, skin_rash"
+Dengue,Malaria,0.375,"chills, headache, high_fever, muscle_pain, nausea, vomiting"
+Chronic cholestasis,Jaundice,0.3636,"abdominal_pain, itching, vomiting, yellowish_skin"
+Chronic cholestasis,Hepatitis B,0.3571,"abdominal_pain, itching, loss_of_appetite, yellowing_of_eyes, yellowish_skin"
+Hepatitis C,Hepatitis E,0.3571,"fatigue, loss_of_appetite, nausea, yellowing_of_eyes, yellowish_skin"
+Hepatitis B,Jaundice,0.3333,"abdominal_pain, dark_urine, fatigue, itching, yellowish_skin"
+Common Cold,Pneumonia,0.3333,"chest_pain, chills, cough, fatigue, high_fever, malaise, phlegm"
+Common Cold,Tuberculosis,0.32,"chest_pain, chills, cough, fatigue, high_fever, malaise, phlegm, swelled_lymph_nodes"
+Dengue,Typhoid,0.3158,"chills, fatigue, headache, high_fever, nausea, vomiting"
+Hepatitis B,Hepatitis E,0.3158,"abdominal_pain, dark_urine, fatigue, loss_of_appetite, yellowing_of_eyes, yellowish_skin"
+Bronchial Asthma,Pneumonia,0.3077,"breathlessness, cough, fatigue, high_fever"
+Hepatitis C,hepatitis A,0.3077,"loss_of_appetite, nausea, yellowing_of_eyes, yellowish_skin"
+Chronic cholestasis,Peptic ulcer diseae,0.3,"abdominal_pain, loss_of_appetite, vomiting"
+Chicken pox,Tuberculosis,0.2857,"fatigue, high_fever, loss_of_appetite, malaise, mild_fever, swelled_lymph_nodes"
+Dengue,Hepatitis E,0.2857,"fatigue, high_fever, joint_pain, loss_of_appetite, nausea, vomiting"
+Drug Reaction,Fungal infection,0.2857,"itching, skin_rash"
+Hepatitis B,Hepatitis C,0.2857,"fatigue, loss_of_appetite, yellowing_of_eyes, yellowish_skin"
+Dengue,Hepatitis D,0.2778,"fatigue, joint_pain, loss_of_appetite, nausea, vomiting"
+Hepatitis B,hepatitis A,0.2778,"abdominal_pain, dark_urine, loss_of_appetite, yellowing_of_eyes, yellowish_skin"
+Chicken pox,Hepatitis B,0.2778,"fatigue, itching, lethargy, loss_of_appetite, malaise"
+(vertigo) Paroymsal Positional Vertigo,Malaria,0.2727,"headache, nausea, vomiting"
+Alcoholic hepatitis,Chronic cholestasis,0.2727,"abdominal_pain, vomiting, yellowish_skin"
+Jaundice,Typhoid,0.2667,"abdominal_pain, fatigue, high_fever, vomiting"
+Malaria,hepatitis A,0.2667,"diarrhoea, muscle_pain, nausea, vomiting"
+Jaundice,hepatitis A,0.2667,"abdominal_pain, dark_urine, vomiting, yellowish_skin"
+Hepatitis E,Typhoid,0.2632,"abdominal_pain, fatigue, high_fever, nausea, vomiting"
+Hepatitis D,Typhoid,0.25,"abdominal_pain, fatigue, nausea, vomiting"
+Hypoglycemia,Malaria,0.25,"headache, nausea, sweating, vomiting"
+Dengue,hepatitis A,0.25,"joint_pain, loss_of_appetite, muscle_pain, nausea, vomiting"
+Alcoholic hepatitis,Jaundice,0.25,"abdominal_pain, vomiting, yellowish_skin"
+Dengue,Tuberculosis,0.25,"chills, fatigue, high_fever, loss_of_appetite, malaise, vomiting"
+Heart attack,Tuberculosis,0.25,"breathlessness, chest_pain, sweating, vomiting"
+Heart attack,Pneumonia,0.25,"breathlessness, chest_pain, sweating"
+Cervical spondylosis,Hypertension,0.25,"dizziness, loss_of_balance"
+GERD,Heart attack,0.25,"chest_pain, vomiting"
+(vertigo) Paroymsal Positional Vertigo,Paralysis (brain hemorrhage),0.25,"headache, vomiting"
+Hepatitis D,Peptic ulcer diseae,0.25,"abdominal_pain, loss_of_appetite, vomiting"
+Common Cold,Dengue,0.24,"chills, fatigue, headache, high_fever, malaise, muscle_pain"
+Diabetes,Hyperthyroidism,0.2353,"excessive_hunger, fatigue, restlessness, weight_loss"
+Hypoglycemia,Migraine,0.2353,"blurred_and_distorted_vision, excessive_hunger, headache, irritability"
+Alcoholic hepatitis,Hepatitis D,0.2308,"abdominal_pain, vomiting, yellowish_skin"
+Bronchial Asthma,Tuberculosis,0.2222,"breathlessness, cough, fatigue, high_fever"
+Typhoid,hepatitis A,0.2222,"abdominal_pain, diarrhoea, nausea, vomiting"
+Arthritis,Osteoarthristis,0.2222,"painful_walking, swelling_joints"
+(vertigo) Paroymsal Positional Vertigo,Hypertension,0.2222,"headache, loss_of_balance"
+Chicken pox,Common Cold,0.2174,"fatigue, headache, high_fever, malaise, swelled_lymph_nodes"
+Peptic ulcer diseae,hepatitis A,0.2143,"abdominal_pain, loss_of_appetite, vomiting"
+(vertigo) Paroymsal Positional Vertigo,Typhoid,0.2143,"headache, nausea, vomiting"
+Hypoglycemia,Typhoid,0.2105,"fatigue, headache, nausea, vomiting"
+Hyperthyroidism,Hypoglycemia,0.2105,"excessive_hunger, fatigue, irritability, sweating"
+Hepatitis E,Tuberculosis,0.2083,"fatigue, high_fever, loss_of_appetite, vomiting, yellowing_of_eyes"
+Alcoholic hepatitis,hepatitis A,0.2,"abdominal_pain, vomiting, yellowish_skin"
+Hyperthyroidism,Hypothyroidism,0.2,"abnormal_menstruation, fatigue, irritability, mood_swings"
+Malaria,Tuberculosis,0.2,"chills, high_fever, sweating, vomiting"
+Chronic cholestasis,Typhoid,0.2,"abdominal_pain, nausea, vomiting"
+Heart attack,Malaria,0.2,"sweating, vomiting"
+Gastroenteritis,Malaria,0.2,"diarrhoea, vomiting"
+(vertigo) Paroymsal Positional Vertigo,Hypoglycemia,0.2,"headache, nausea, vomiting"
+Bronchial Asthma,Hepatitis C,0.2,"family_history, fatigue"
+Malaria,Paralysis (brain hemorrhage),0.2,"headache, vomiting"
+Jaundice,Tuberculosis,0.2,"fatigue, high_fever, vomiting, weight_loss"
+Hepatitis D,Tuberculosis,0.1905,"fatigue, loss_of_appetite, vomiting, yellowing_of_eyes"
+Common Cold,Malaria,0.1905,"chills, headache, high_fever, muscle_pain"
+Dengue,Pneumonia,0.1905,"chills, fatigue, high_fever, malaise"
+Hepatitis E,Peptic ulcer diseae,0.1875,"abdominal_pain, loss_of_appetite, vomiting"
+Chicken pox,Jaundice,0.1875,"fatigue, high_fever, itching"
+Malaria,Pneumonia,0.1875,"chills, high_fever, sweating"
+Alcoholic hepatitis,Peptic ulcer diseae,0.1818,"abdominal_pain, vomiting"
+(vertigo) Paroymsal Positional Vertigo,Chronic cholestasis,0.1818,"nausea, vomiting"
+Dengue,Hypoglycemia,0.1818,"fatigue, headache, nausea, vomiting"
+(vertigo) Paroymsal Positional Vertigo,Dengue,0.1765,"headache, nausea, vomiting"
+Alcoholic hepatitis,Hepatitis E,0.1765,"abdominal_pain, vomiting, yellowish_skin"
+Dengue,Hepatitis C,0.1765,"fatigue, loss_of_appetite, nausea"
+Tuberculosis,Typhoid,0.1739,"chills, fatigue, high_fever, vomiting"
+Tuberculosis,hepatitis A,0.1739,"loss_of_appetite, mild_fever, vomiting, yellowing_of_eyes"
+Hepatitis B,Tuberculosis,0.1667,"fatigue, loss_of_appetite, malaise, yellowing_of_eyes"
+Hepatitis E,Malaria,0.1667,"high_fever, nausea, vomiting"
+Hepatitis C,Jaundice,0.1667,"fatigue, yellowish_skin"
+Chronic cholestasis,Dengue,0.1667,"loss_of_appetite, nausea, vomiting"
+Common Cold,Typhoid,0.1667,"chills, fatigue, headache, high_fever"
+Jaundice,Peptic ulcer diseae,0.1667,"abdominal_pain, vomiting"
+Bronchial Asthma,Jaundice,0.1667,"fatigue, high_fever"
+Hepatitis D,Hypoglycemia,0.1667,"fatigue, nausea, vomiting"
+Dengue,Jaundice,0.1579,"fatigue, high_fever, vomiting"
+Chicken pox,Pneumonia,0.1579,"fatigue, high_fever, malaise"
+Chicken pox,Typhoid,0.1579,"fatigue, headache, high_fever"
+GERD,Tuberculosis,0.1579,"chest_pain, cough, vomiting"
+Diabetes,Hypoglycemia,0.1579,"blurred_and_distorted_vision, excessive_hunger, fatigue"
+Hepatitis C,Tuberculosis,0.1579,"fatigue, loss_of_appetite, yellowing_of_eyes"
+Pneumonia,Typhoid,0.1579,"chills, fatigue, high_fever"
+Hyperthyroidism,Pneumonia,0.1579,"fast_heart_rate, fatigue, sweating"
+(vertigo) Paroymsal Positional Vertigo,Hepatitis D,0.1538,"nausea, vomiting"
+Chicken pox,Fungal infection,0.1538,"itching, skin_rash"
+Gastroenteritis,hepatitis A,0.1538,"diarrhoea, vomiting"
+Paralysis (brain hemorrhage),Typhoid,0.1538,"headache, vomiting"
+Gastroenteritis,Typhoid,0.1538,"diarrhoea, vomiting"
+Chronic cholestasis,Malaria,0.1538,"nausea, vomiting"
+Chronic cholestasis,Tuberculosis,0.15,"loss_of_appetite, vomiting, yellowing_of_eyes"
+Bronchial Asthma,Common Cold,0.15,"cough, fatigue, high_fever"
+Heart attack,Paralysis (brain hemorrhage),0.1429,vomiting
+Gastroenteritis,Heart attack,0.1429,vomiting
+Hypoglycemia,Paralysis (brain hemorrhage),0.1429,"headache, vomiting"
+Chicken pox,Drug Reaction,0.1429,"itching, skin_rash"
+Acne,Fungal infection,0.1429,skin_rash
+Chicken pox,Hepatitis E,0.1429,"fatigue, high_fever, loss_of_appetite"
+Heart attack,Hypoglycemia,0.1429,"sweating, vomiting"
+Gastroenteritis,Paralysis (brain hemorrhage),0.1429,vomiting
+Chicken pox,Impetigo,0.1429,"high_fever, skin_rash"
+Jaundice,Malaria,0.1429,"high_fever, vomiting"
+Hepatitis E,Hypoglycemia,0.1364,"fatigue, nausea, vomiting"
+Chicken pox,Hepatitis C,0.1333,"fatigue, loss_of_appetite"
+GERD,Pneumonia,0.1333,"chest_pain, cough"
+(vertigo) Paroymsal Positional Vertigo,hepatitis A,0.1333,"nausea, vomiting"
+Bronchial Asthma,Typhoid,0.1333,"fatigue, high_fever"
+Diabetes,Varicose veins,0.1333,"fatigue, obesity"
+Hepatitis D,Malaria,0.1333,"nausea, vomiting"
+Bronchial Asthma,Chicken pox,0.1333,"fatigue, high_fever"
+Hepatitis C,Typhoid,0.1333,"fatigue, nausea"
+Peptic ulcer diseae,Typhoid,0.1333,"abdominal_pain, vomiting"
+Dengue,Hepatitis B,0.1304,"fatigue, loss_of_appetite, malaise"
+Fungal infection,Impetigo,0.125,skin_rash
+Dengue,Paralysis (brain hemorrhage),0.125,"headache, vomiting"
+AIDS,Impetigo,0.125,high_fever
+Chicken pox,Chronic cholestasis,0.125,"itching, loss_of_appetite"
+Hepatitis C,Hypoglycemia,0.125,"fatigue, nausea"
+Heart attack,Hypertension,0.125,chest_pain
+Hepatitis B,Peptic ulcer diseae,0.125,"abdominal_pain, loss_of_appetite"
+Alcoholic hepatitis,Typhoid,0.125,"abdominal_pain, vomiting"
+Diabetes,Jaundice,0.125,"fatigue, weight_loss"
+Acne,Drug Reaction,0.125,skin_rash
+Hypertension,Paralysis (brain hemorrhage),0.125,headache
+Hyperthyroidism,Tuberculosis,0.125,"fatigue, sweating, weight_loss"
+Acne,Impetigo,0.125,skin_rash
+Drug Reaction,Urinary tract infection,0.125,burning_micturition
+Hypoglycemia,Tuberculosis,0.12,"fatigue, sweating, vomiting"
+(vertigo) Paroymsal Positional Vertigo,Hepatitis E,0.1176,"nausea, vomiting"
+Chronic cholestasis,Hypoglycemia,0.1176,"nausea, vomiting"
+Jaundice,Pneumonia,0.1176,"fatigue, high_fever"
+Chicken pox,Malaria,0.1176,"headache, high_fever"
+Hyperthyroidism,Jaundice,0.1176,"fatigue, weight_loss"
+Bronchial Asthma,Hepatitis E,0.1176,"fatigue, high_fever"
+Hyperthyroidism,Malaria,0.1176,"diarrhoea, sweating"
+Dengue,Impetigo,0.1176,"high_fever, skin_rash"
+Alcoholic hepatitis,Hepatitis B,0.1176,"abdominal_pain, yellowish_skin"
+Diabetes,Migraine,0.1176,"blurred_and_distorted_vision, excessive_hunger"
+Chicken pox,Hepatitis D,0.1111,"fatigue, loss_of_appetite"
+AIDS,Bronchial Asthma,0.1111,high_fever
+Bronchial Asthma,Dengue,0.1111,"fatigue, high_fever"
+Drug Reaction,Impetigo,0.1111,skin_rash
+Dengue,Psoriasis,0.1111,"joint_pain, skin_rash"
+Dengue,Peptic ulcer diseae,0.1111,"loss_of_appetite, vomiting"
+Hyperthyroidism,Migraine,0.1111,"excessive_hunger, irritability"
+Hypoglycemia,Jaundice,0.1111,"fatigue, vomiting"
+Acne,Psoriasis,0.1111,skin_rash
+Bronchial Asthma,Heart attack,0.1111,breathlessness
+GERD,Gastroenteritis,0.1111,vomiting
+GERD,Paralysis (brain hemorrhage),0.1111,vomiting
+Fungal infection,Psoriasis,0.1111,skin_rash
+Gastroenteritis,Peptic ulcer diseae,0.1111,vomiting
+Heart attack,Peptic ulcer diseae,0.1111,vomiting
+(vertigo) Paroymsal Positional Vertigo,Heart attack,0.1111,vomiting
+(vertigo) Paroymsal Positional Vertigo,Gastroenteritis,0.1111,vomiting
+Paralysis (brain hemorrhage),Peptic ulcer diseae,0.1111,vomiting
+Chicken pox,Diabetes,0.1053,"fatigue, lethargy"
+Allergy,Common Cold,0.1053,"chills, continuous_sneezing"
+(vertigo) Paroymsal Positional Vertigo,Cervical spondylosis,0.1,loss_of_balance
+Peptic ulcer diseae,Tuberculosis,0.1,"loss_of_appetite, vomiting"
+Impetigo,Psoriasis,0.1,skin_rash
+Chronic cholestasis,Heart attack,0.1,vomiting
+GERD,Hypertension,0.1,chest_pain
+Chicken pox,hepatitis A,0.1,"loss_of_appetite, mild_fever"
+Alcoholic hepatitis,Heart attack,0.1,vomiting
+Diabetes,Hepatitis B,0.1,"fatigue, lethargy"
+Bronchial Asthma,Impetigo,0.1,high_fever
+Alcoholic hepatitis,Gastroenteritis,0.1,vomiting
+Drug Reaction,Psoriasis,0.1,skin_rash
+Drug Reaction,GERD,0.1,stomach_pain
+Chronic cholestasis,Fungal infection,0.1,itching
+Cervical spondylosis,Osteoarthristis,0.1,neck_pain
+Alcoholic hepatitis,Paralysis (brain hemorrhage),0.1,vomiting
+Hypothyroidism,Migraine,0.1,"depression, irritability"
+Hyperthyroidism,Typhoid,0.1,"diarrhoea, fatigue"
+Chronic cholestasis,Gastroenteritis,0.1,vomiting
+Common Cold,Hypertension,0.1,"chest_pain, headache"
+Chronic cholestasis,Paralysis (brain hemorrhage),0.1,vomiting
+Hepatitis B,Pneumonia,0.0952,"fatigue, malaise"
+Hepatitis B,Typhoid,0.0952,"abdominal_pain, fatigue"
+Hypoglycemia,hepatitis A,0.0952,"nausea, vomiting"
+Hypoglycemia,Pneumonia,0.0952,"fatigue, sweating"
+Common Cold,GERD,0.0952,"chest_pain, cough"
+Chicken pox,Hypoglycemia,0.0952,"fatigue, headache"
+Diabetes,Hypothyroidism,0.0952,"fatigue, lethargy"
+Hepatitis E,Pneumonia,0.0909,"fatigue, high_fever"
+AIDS,Malaria,0.0909,high_fever
+Jaundice,Paralysis (brain hemorrhage),0.0909,vomiting
+Chronic cholestasis,Drug Reaction,0.0909,itching
+AIDS,Jaundice,0.0909,high_fever
+Chicken pox,Hypothyroidism,0.0909,"fatigue, lethargy"
+Fungal infection,Jaundice,0.0909,itching
+Bronchial Asthma,GERD,0.0909,cough
+(vertigo) Paroymsal Positional Vertigo,GERD,0.0909,vomiting
+Osteoarthristis,Psoriasis,0.0909,joint_pain
+(vertigo) Paroymsal Positional Vertigo,Peptic ulcer diseae,0.0909,vomiting
+GERD,Peptic ulcer diseae,0.0909,vomiting
+Allergy,Malaria,0.0909,chills
+Heart attack,Jaundice,0.0909,vomiting
+Hepatitis C,Peptic ulcer diseae,0.0909,loss_of_appetite
+Gastroenteritis,Jaundice,0.0909,vomiting
+(vertigo) Paroymsal Positional Vertigo,Hepatitis C,0.0909,nausea
+Hepatitis B,Hypothyroidism,0.087,"fatigue, lethargy"
+Common Cold,Jaundice,0.087,"fatigue, high_fever"
+Hypoglycemia,Hypothyroidism,0.087,"fatigue, irritability"
+(vertigo) Paroymsal Positional Vertigo,Alcoholic hepatitis,0.0833,vomiting
+Hepatitis C,Varicose veins,0.0833,fatigue
+Diabetes,Tuberculosis,0.0833,"fatigue, weight_loss"
+Drug Reaction,Jaundice,0.0833,itching
+Hepatitis D,Paralysis (brain hemorrhage),0.0833,vomiting
+Alcoholic hepatitis,Hepatitis C,0.0833,yellowish_skin
+Impetigo,Malaria,0.0833,high_fever
+Migraine,Paralysis (brain hemorrhage),0.0833,headache
+Chronic cholestasis,GERD,0.0833,vomiting
+Impetigo,Jaundice,0.0833,high_fever
+Hypertension,Malaria,0.0833,headache
+Alcoholic hepatitis,GERD,0.0833,vomiting
+Bronchial Asthma,Varicose veins,0.0833,fatigue
+Gastroenteritis,Hepatitis D,0.0833,vomiting
+Heart attack,Hepatitis D,0.0833,vomiting
+Arthritis,Migraine,0.0769,stiff_neck
+Bronchial Asthma,Malaria,0.0769,high_fever
+GERD,Jaundice,0.0769,vomiting
+GERD,Malaria,0.0769,vomiting
+Hepatitis C,Malaria,0.0769,nausea
+(vertigo) Paroymsal Positional Vertigo,Jaundice,0.0769,vomiting
+Malaria,Peptic ulcer diseae,0.0769,vomiting
+Hypertension,Migraine,0.0769,headache
+Common Cold,Hepatitis B,0.0741,"fatigue, malaise"
+Common Cold,Hypoglycemia,0.0741,"fatigue, headache"
+(vertigo) Paroymsal Positional Vertigo,Migraine,0.0714,headache
+Paralysis (brain hemorrhage),hepatitis A,0.0714,vomiting
+Allergy,Pneumonia,0.0714,chills
+Gastroenteritis,Hyperthyroidism,0.0714,diarrhoea
+GERD,Hepatitis D,0.0714,vomiting
+GERD,Migraine,0.0714,acidity
+AIDS,Chicken pox,0.0714,high_fever
+Heart attack,Typhoid,0.0714,vomiting
+Heart attack,Hyperthyroidism,0.0714,sweating
+Allergy,Typhoid,0.0714,chills
+Heart attack,hepatitis A,0.0714,vomiting
+AIDS,Typhoid,0.0714,high_fever
+Jaundice,Varicose veins,0.0714,fatigue
+Chicken pox,Paralysis (brain hemorrhage),0.0714,headache
+AIDS,Pneumonia,0.0714,high_fever
+Hepatitis D,Osteoarthristis,0.0714,joint_pain
+Hepatitis D,Psoriasis,0.0714,joint_pain
+Bronchial Asthma,Hepatitis D,0.0714,fatigue
+Acne,Chicken pox,0.0714,skin_rash
+Alcoholic hepatitis,Malaria,0.0714,vomiting
+Migraine,Peptic ulcer diseae,0.0714,indigestion
+Common Cold,Hepatitis E,0.0714,"fatigue, high_fever"
+Arthritis,Hyperthyroidism,0.0667,muscle_weakness
+Dimorphic hemmorhoids(piles),Typhoid,0.0667,constipation
+Bronchial Asthma,Diabetes,0.0667,fatigue
+Impetigo,Pneumonia,0.0667,high_fever
+Hypertension,Pneumonia,0.0667,chest_pain
+Chicken pox,Hypertension,0.0667,headache
+Impetigo,Typhoid,0.0667,high_fever
+Hypertension,Typhoid,0.0667,headache
+Fungal infection,Hepatitis B,0.0667,itching
+Diabetes,Hepatitis C,0.0667,fatigue
+Hepatitis D,Varicose veins,0.0667,fatigue
+Gastroenteritis,Hypoglycemia,0.0667,vomiting
+(vertigo) Paroymsal Positional Vertigo,Chicken pox,0.0625,headache
+Osteoarthristis,hepatitis A,0.0625,joint_pain
+GERD,Typhoid,0.0625,vomiting
+Psoriasis,hepatitis A,0.0625,joint_pain
+Hepatitis E,Paralysis (brain hemorrhage),0.0625,vomiting
+Bronchial Asthma,Hyperthyroidism,0.0625,fatigue
+Hepatitis C,Hyperthyroidism,0.0625,fatigue
+Drug Reaction,Hepatitis B,0.0625,itching
+Hypertension,Hypoglycemia,0.0625,headache
+Chicken pox,Psoriasis,0.0625,skin_rash
+Chicken pox,Peptic ulcer diseae,0.0625,loss_of_appetite
+GERD,hepatitis A,0.0625,vomiting
+Gastroenteritis,Hepatitis E,0.0625,vomiting
+Heart attack,Hepatitis E,0.0625,vomiting
+Hepatitis C,Pneumonia,0.0625,fatigue
+Malaria,Migraine,0.0625,headache
+AIDS,Hepatitis E,0.0625,high_fever
+GERD,Hypoglycemia,0.0588,vomiting
+Typhoid,Varicose veins,0.0588,fatigue
+Pneumonia,Varicose veins,0.0588,fatigue
+AIDS,Dengue,0.0588,high_fever
+Chicken pox,Varicose veins,0.0588,fatigue
+Bronchial Asthma,Hepatitis B,0.0588,fatigue
+Bronchial Asthma,Hypoglycemia,0.0588,fatigue
+Hepatitis E,Impetigo,0.0588,high_fever
+Dengue,Fungal infection,0.0588,skin_rash
+Dengue,Gastroenteritis,0.0588,vomiting
+Dengue,Heart attack,0.0588,vomiting
+Hypertension,Hypothyroidism,0.0588,dizziness
+Allergy,Dengue,0.0588,chills
+Acne,Dengue,0.0588,skin_rash
+Hyperthyroidism,Varicose veins,0.0588,fatigue
+Cervical spondylosis,Hypothyroidism,0.0588,dizziness
+Hypoglycemia,Peptic ulcer diseae,0.0588,vomiting
+GERD,Hepatitis E,0.0556,vomiting
+Hepatitis B,Varicose veins,0.0556,fatigue
+Hepatitis E,Osteoarthristis,0.0556,joint_pain
+Cervical spondylosis,Dengue,0.0556,back_pain
+Hypoglycemia,Varicose veins,0.0556,fatigue
+Dengue,Drug Reaction,0.0556,skin_rash
+Dengue,Hypertension,0.0556,headache
+Hepatitis C,Hypothyroidism,0.0556,fatigue
+Alcoholic hepatitis,Hypoglycemia,0.0556,vomiting
+Hepatitis E,Psoriasis,0.0556,joint_pain
+Bronchial Asthma,Hypothyroidism,0.0556,fatigue
+Diabetes,Hepatitis D,0.0556,fatigue
+Allergy,Tuberculosis,0.0526,chills
+Gastroenteritis,Tuberculosis,0.0526,vomiting
+Hepatitis D,Pneumonia,0.0526,fatigue
+Hepatitis E,Varicose veins,0.0526,fatigue
+Dengue,GERD,0.0526,vomiting
+Hepatitis D,Hyperthyroidism,0.0526,fatigue
+Migraine,Typhoid,0.0526,headache
+Paralysis (brain hemorrhage),Tuberculosis,0.0526,vomiting
+Hypothyroidism,Varicose veins,0.0526,fatigue
+AIDS,Tuberculosis,0.0526,high_fever
+Dengue,Osteoarthristis,0.0526,joint_pain
+Chicken pox,Migraine,0.0526,headache
+Diabetes,Pneumonia,0.05,fatigue
+Alcoholic hepatitis,Dengue,0.05,vomiting
+Dengue,Varicose veins,0.05,fatigue
+Diabetes,Typhoid,0.05,fatigue
+Impetigo,Tuberculosis,0.05,high_fever
+Hypertension,Tuberculosis,0.05,chest_pain
+Common Cold,Paralysis (brain hemorrhage),0.05,headache
+Hypothyroidism,Jaundice,0.05,fatigue
+AIDS,Common Cold,0.05,high_fever
+Common Cold,Heart attack,0.05,chest_pain
+Common Cold,Impetigo,0.0476,high_fever
+Hepatitis D,Hypothyroidism,0.0476,fatigue
+Hyperthyroidism,hepatitis A,0.0476,diarrhoea
+Chicken pox,Hyperthyroidism,0.0476,fatigue
+(vertigo) Paroymsal Positional Vertigo,Tuberculosis,0.0476,vomiting
+Hepatitis B,Hyperthyroidism,0.0455,fatigue
+Diabetes,Hepatitis E,0.0455,fatigue
+(vertigo) Paroymsal Positional Vertigo,Common Cold,0.0455,headache
+Dengue,Migraine,0.0455,headache
+Tuberculosis,Varicose veins,0.0455,fatigue
+Common Cold,Hepatitis C,0.0455,fatigue
+Alcoholic hepatitis,Tuberculosis,0.0455,vomiting
+Hypothyroidism,Pneumonia,0.0435,fatigue
+Hypothyroidism,Typhoid,0.0435,fatigue
+Dengue,Diabetes,0.0435,fatigue
+Common Cold,Varicose veins,0.0435,fatigue
+Hepatitis B,Hypoglycemia,0.0435,fatigue
+Hepatitis E,Hyperthyroidism,0.0435,fatigue
+Dengue,Hyperthyroidism,0.0417,fatigue
+Hepatitis E,Hypothyroidism,0.04,fatigue
+Common Cold,Migraine,0.04,headache
+Common Cold,Hepatitis D,0.04,fatigue
+Dengue,Hypothyroidism,0.0385,fatigue
+Common Cold,Diabetes,0.0385,fatigue
+Common Cold,Hyperthyroidism,0.037,fatigue
+Common Cold,hepatitis A,0.037,muscle_pain
+Hypothyroidism,Tuberculosis,0.0357,fatigue
+Common Cold,Hypothyroidism,0.0345,fatigue
+Alcoholic hepatitis,Arthritis,0.0,
+Alcoholic hepatitis,Allergy,0.0,
+Alcoholic hepatitis,Fungal infection,0.0,
+Acne,Hyperthyroidism,0.0,
+Acne,Hypoglycemia,0.0,
+Acne,Hypothyroidism,0.0,
+Hepatitis E,Hypertension,0.0,
+Acne,hepatitis A,0.0,
+Alcoholic hepatitis,Pneumonia,0.0,
+Alcoholic hepatitis,Osteoarthristis,0.0,
+Alcoholic hepatitis,Migraine,0.0,
+Hepatitis E,Migraine,0.0,
+Alcoholic hepatitis,Impetigo,0.0,
+Alcoholic hepatitis,Hypothyroidism,0.0,
+Alcoholic hepatitis,Hyperthyroidism,0.0,
+Alcoholic hepatitis,Hypertension,0.0,
+Alcoholic hepatitis,Dimorphic hemmorhoids(piles),0.0,
+Alcoholic hepatitis,Drug Reaction,0.0,
+Hypertension,Urinary tract infection,0.0,
+Hypertension,hepatitis A,0.0,
+Hyperthyroidism,Impetigo,0.0,
+Hyperthyroidism,Osteoarthristis,0.0,
+Hyperthyroidism,Paralysis (brain hemorrhage),0.0,
+Acne,Jaundice,0.0,
+Acne,Malaria,0.0,
+Acne,Migraine,0.0,
+Acne,Osteoarthristis,0.0,
+Acne,Paralysis (brain hemorrhage),0.0,
+Acne,Peptic ulcer diseae,0.0,
+Acne,Pneumonia,0.0,
+Acne,Tuberculosis,0.0,
+Acne,Typhoid,0.0,
+Hepatitis D,Hypertension,0.0,
+Acne,Varicose veins,0.0,
+Acne,Chronic cholestasis,0.0,
+Acne,Common Cold,0.0,
+Hepatitis E,Urinary tract infection,0.0,
+Hypertension,Hyperthyroidism,0.0,
+Hypertension,Impetigo,0.0,
+Hypertension,Jaundice,0.0,
+Hypertension,Osteoarthristis,0.0,
+Hepatitis D,Urinary tract infection,0.0,
+Alcoholic hepatitis,Bronchial Asthma,0.0,
+Alcoholic hepatitis,Cervical spondylosis,0.0,
+Alcoholic hepatitis,Chicken pox,0.0,
+Alcoholic hepatitis,Common Cold,0.0,
+Alcoholic hepatitis,Diabetes,0.0,
+Acne,Urinary tract infection,0.0,
+Allergy,Hypoglycemia,0.0,
+Allergy,Hypothyroidism,0.0,
+Allergy,Impetigo,0.0,
+Allergy,Jaundice,0.0,
+Allergy,Migraine,0.0,
+Alcoholic hepatitis,Psoriasis,0.0,
+Hepatitis B,Migraine,0.0,
+Hepatitis B,Osteoarthristis,0.0,
+Hepatitis B,Paralysis (brain hemorrhage),0.0,
+Hepatitis B,Psoriasis,0.0,
+Hepatitis B,Urinary tract infection,0.0,
+Allergy,Psoriasis,0.0,
+Allergy,Urinary tract infection,0.0,
+Hypertension,Varicose veins,0.0,
+Allergy,hepatitis A,0.0,
+Arthritis,Bronchial Asthma,0.0,
+Arthritis,Cervical spondylosis,0.0,
+Arthritis,Chicken pox,0.0,
+Arthritis,Chronic cholestasis,0.0,
+Arthritis,Common Cold,0.0,
+Arthritis,Dengue,0.0,
+Allergy,Fungal infection,0.0,
+Allergy,GERD,0.0,
+Allergy,Gastroenteritis,0.0,
+Heart attack,Psoriasis,0.0,
+Heart attack,Urinary tract infection,0.0,
+Heart attack,Varicose veins,0.0,
+Allergy,Varicose veins,0.0,
+Hepatitis D,Impetigo,0.0,
+Hepatitis D,Migraine,0.0,
+Hepatitis C,Hypertension,0.0,
+Alcoholic hepatitis,Urinary tract infection,0.0,
+Alcoholic hepatitis,Varicose veins,0.0,
+Allergy,Arthritis,0.0,
+Allergy,Bronchial Asthma,0.0,
+Allergy,Cervical spondylosis,0.0,
+Allergy,Chicken pox,0.0,
+Allergy,Chronic cholestasis,0.0,
+Allergy,Diabetes,0.0,
+Allergy,Dimorphic hemmorhoids(piles),0.0,
+Allergy,Drug Reaction,0.0,
+Allergy,Hyperthyroidism,0.0,
+Hepatitis C,Migraine,0.0,
+Hepatitis C,Osteoarthristis,0.0,
+Hepatitis C,Paralysis (brain hemorrhage),0.0,
+Hepatitis C,Psoriasis,0.0,
+Hepatitis C,Urinary tract infection,0.0,
+Hepatitis B,Impetigo,0.0,
+Hepatitis B,Malaria,0.0,
+Allergy,Heart attack,0.0,
+Allergy,Hepatitis B,0.0,
+Allergy,Hepatitis C,0.0,
+Allergy,Hepatitis D,0.0,
+Allergy,Hepatitis E,0.0,
+Allergy,Hypertension,0.0,
+Hepatitis C,Impetigo,0.0,
+Peptic ulcer diseae,Varicose veins,0.0,
+AIDS,Acne,0.0,
+AIDS,Alcoholic hepatitis,0.0,
+AIDS,Allergy,0.0,
+AIDS,Arthritis,0.0,
+AIDS,Cervical spondylosis,0.0,
+AIDS,Chronic cholestasis,0.0,
+AIDS,Diabetes,0.0,
+AIDS,Dimorphic hemmorhoids(piles),0.0,
+Malaria,Psoriasis,0.0,
+Malaria,Urinary tract infection,0.0,
+Malaria,Varicose veins,0.0,
+Acne,Hepatitis E,0.0,
+Migraine,Pneumonia,0.0,
+Migraine,Psoriasis,0.0,
+Migraine,Tuberculosis,0.0,
+Impetigo,Varicose veins,0.0,
+Impetigo,hepatitis A,0.0,
+AIDS,Gastroenteritis,0.0,
+AIDS,Heart attack,0.0,
+AIDS,Hepatitis B,0.0,
+AIDS,Hepatitis C,0.0,
+AIDS,Hepatitis D,0.0,
+AIDS,Hypertension,0.0,
+AIDS,Hyperthyroidism,0.0,
+AIDS,Hypoglycemia,0.0,
+Migraine,Osteoarthristis,0.0,
+Chronic cholestasis,Hypothyroidism,0.0,
+Chronic cholestasis,Impetigo,0.0,
+(vertigo) Paroymsal Positional Vertigo,Diabetes,0.0,
+(vertigo) Paroymsal Positional Vertigo,Dimorphic hemmorhoids(piles),0.0,
+(vertigo) Paroymsal Positional Vertigo,Drug Reaction,0.0,
+(vertigo) Paroymsal Positional Vertigo,Fungal infection,0.0,
+(vertigo) Paroymsal Positional Vertigo,Hepatitis B,0.0,
+Pneumonia,hepatitis A,0.0,
+Psoriasis,Tuberculosis,0.0,
+Psoriasis,Typhoid,0.0,
+Peptic ulcer diseae,Pneumonia,0.0,
+Peptic ulcer diseae,Psoriasis,0.0,
+Peptic ulcer diseae,Urinary tract infection,0.0,
+(vertigo) Paroymsal Positional Vertigo,Hyperthyroidism,0.0,
+(vertigo) Paroymsal Positional Vertigo,Acne,0.0,
+(vertigo) Paroymsal Positional Vertigo,Bronchial Asthma,0.0,
+Varicose veins,hepatitis A,0.0,
+Psoriasis,Urinary tract infection,0.0,
+Psoriasis,Varicose veins,0.0,
+Tuberculosis,Urinary tract infection,0.0,
+Typhoid,Urinary tract infection,0.0,
+Urinary tract infection,Varicose veins,0.0,
+Urinary tract infection,hepatitis A,0.0,
+(vertigo) Paroymsal Positional Vertigo,Allergy,0.0,
+Migraine,Urinary tract infection,0.0,
+Migraine,Varicose veins,0.0,
+Migraine,hepatitis A,0.0,
+(vertigo) Paroymsal Positional Vertigo,AIDS,0.0,
+Hypoglycemia,Urinary tract infection,0.0,
+Hypothyroidism,Impetigo,0.0,
+Hypothyroidism,Malaria,0.0,
+Hypothyroidism,Osteoarthristis,0.0,
+Hypothyroidism,Paralysis (brain hemorrhage),0.0,
+Hypothyroidism,Peptic ulcer diseae,0.0,
+Hypothyroidism,Psoriasis,0.0,
+Hyperthyroidism,Peptic ulcer diseae,0.0,
+Hyperthyroidism,Psoriasis,0.0,
+Acne,Diabetes,0.0,
+Acne,Dimorphic hemmorhoids(piles),0.0,
+Acne,GERD,0.0,
+Acne,Gastroenteritis,0.0,
+AIDS,Hypothyroidism,0.0,
+Acne,Hepatitis B,0.0,
+Acne,Hepatitis C,0.0,
+Acne,Hepatitis D,0.0,
+Hepatitis B,Hypertension,0.0,
+Acne,Hypertension,0.0,
+AIDS,Migraine,0.0,
+AIDS,Osteoarthristis,0.0,
+AIDS,Paralysis (brain hemorrhage),0.0,
+Hyperthyroidism,Urinary tract infection,0.0,
+Hypoglycemia,Impetigo,0.0,
+Hypoglycemia,Osteoarthristis,0.0,
+Hypertension,Peptic ulcer diseae,0.0,
+Hypertension,Psoriasis,0.0,
+Acne,Heart attack,0.0,
+(vertigo) Paroymsal Positional Vertigo,Urinary tract infection,0.0,
+(vertigo) Paroymsal Positional Vertigo,Varicose veins,0.0,
+Jaundice,Migraine,0.0,
+Jaundice,Osteoarthristis,0.0,
+Jaundice,Psoriasis,0.0,
+Jaundice,Urinary tract infection,0.0,
+Malaria,Osteoarthristis,0.0,
+Hypothyroidism,Urinary tract infection,0.0,
+Hypothyroidism,hepatitis A,0.0,
+Impetigo,Migraine,0.0,
+Impetigo,Osteoarthristis,0.0,
+Impetigo,Paralysis (brain hemorrhage),0.0,
+Impetigo,Peptic ulcer diseae,0.0,
+AIDS,GERD,0.0,
+Hypoglycemia,Psoriasis,0.0,
+AIDS,Peptic ulcer diseae,0.0,
+AIDS,Psoriasis,0.0,
+AIDS,Urinary tract infection,0.0,
+AIDS,Varicose veins,0.0,
+AIDS,hepatitis A,0.0,
+Acne,Alcoholic hepatitis,0.0,
+Acne,Allergy,0.0,
+Acne,Arthritis,0.0,
+Acne,Bronchial Asthma,0.0,
+Acne,Cervical spondylosis,0.0,
+AIDS,Drug Reaction,0.0,
+AIDS,Fungal infection,0.0,
+Impetigo,Urinary tract infection,0.0,
+Cervical spondylosis,Drug Reaction,0.0,
+Cervical spondylosis,Fungal infection,0.0,
+Cervical spondylosis,GERD,0.0,
+Cervical spondylosis,Gastroenteritis,0.0,
+Cervical spondylosis,Heart attack,0.0,
+Cervical spondylosis,Hepatitis B,0.0,
+Cervical spondylosis,Hepatitis C,0.0,
+Cervical spondylosis,Hepatitis D,0.0,
+Cervical spondylosis,Hepatitis E,0.0,
+Cervical spondylosis,Hyperthyroidism,0.0,
+Diabetes,Hypertension,0.0,
+Diabetes,Impetigo,0.0,
+Diabetes,Malaria,0.0,
+Heart attack,Migraine,0.0,
+Diabetes,Paralysis (brain hemorrhage),0.0,
+Diabetes,Peptic ulcer diseae,0.0,
+Cervical spondylosis,Jaundice,0.0,
+Cervical spondylosis,Malaria,0.0,
+Cervical spondylosis,Migraine,0.0,
+Cervical spondylosis,Paralysis (brain hemorrhage),0.0,
+Cervical spondylosis,Peptic ulcer diseae,0.0,
+Cervical spondylosis,Pneumonia,0.0,
+Cervical spondylosis,Psoriasis,0.0,
+Cervical spondylosis,Tuberculosis,0.0,
+Cervical spondylosis,Typhoid,0.0,
+Cervical spondylosis,Urinary tract infection,0.0,
+Cervical spondylosis,Varicose veins,0.0,
+Diabetes,Osteoarthristis,0.0,
+Dimorphic hemmorhoids(piles),Hypothyroidism,0.0,
+Dimorphic hemmorhoids(piles),Impetigo,0.0,
+Dimorphic hemmorhoids(piles),Jaundice,0.0,
+Dimorphic hemmorhoids(piles),Malaria,0.0,
+Dimorphic hemmorhoids(piles),Migraine,0.0,
+Dimorphic hemmorhoids(piles),Osteoarthristis,0.0,
+Dimorphic hemmorhoids(piles),Paralysis (brain hemorrhage),0.0,
+Dimorphic hemmorhoids(piles),Peptic ulcer diseae,0.0,
+Dimorphic hemmorhoids(piles),Pneumonia,0.0,
+Dimorphic hemmorhoids(piles),Psoriasis,0.0,
+Dimorphic hemmorhoids(piles),Tuberculosis,0.0,
+Dimorphic hemmorhoids(piles),Urinary tract infection,0.0,
+Dimorphic hemmorhoids(piles),Varicose veins,0.0,
+Cervical spondylosis,Dimorphic hemmorhoids(piles),0.0,
+Diabetes,Urinary tract infection,0.0,
+Diabetes,hepatitis A,0.0,
+Dimorphic hemmorhoids(piles),Drug Reaction,0.0,
+Dimorphic hemmorhoids(piles),Fungal infection,0.0,
+Dimorphic hemmorhoids(piles),GERD,0.0,
+Dimorphic hemmorhoids(piles),Gastroenteritis,0.0,
+Dimorphic hemmorhoids(piles),Heart attack,0.0,
+Dimorphic hemmorhoids(piles),Hepatitis B,0.0,
+Dimorphic hemmorhoids(piles),Hepatitis C,0.0,
+Dimorphic hemmorhoids(piles),Hepatitis D,0.0,
+Dimorphic hemmorhoids(piles),Hepatitis E,0.0,
+Dimorphic hemmorhoids(piles),Hypertension,0.0,
+Cervical spondylosis,Diabetes,0.0,
+Diabetes,Psoriasis,0.0,
+Chronic cholestasis,Osteoarthristis,0.0,
+Chronic cholestasis,Pneumonia,0.0,
+Chronic cholestasis,Psoriasis,0.0,
+Chronic cholestasis,Urinary tract infection,0.0,
+Chronic cholestasis,Varicose veins,0.0,
+Chronic cholestasis,Common Cold,0.0,
+Chronic cholestasis,Diabetes,0.0,
+Common Cold,Fungal infection,0.0,
+Common Cold,Gastroenteritis,0.0,
+(vertigo) Paroymsal Positional Vertigo,Arthritis,0.0,
+(vertigo) Paroymsal Positional Vertigo,Osteoarthristis,0.0,
+(vertigo) Paroymsal Positional Vertigo,Pneumonia,0.0,
+(vertigo) Paroymsal Positional Vertigo,Psoriasis,0.0,
+Cervical spondylosis,hepatitis A,0.0,
+Paralysis (brain hemorrhage),Varicose veins,0.0,
+Osteoarthristis,Paralysis (brain hemorrhage),0.0,
+Osteoarthristis,Peptic ulcer diseae,0.0,
+Osteoarthristis,Pneumonia,0.0,
+Osteoarthristis,Tuberculosis,0.0,
+Osteoarthristis,Typhoid,0.0,
+Osteoarthristis,Urinary tract infection,0.0,
+Osteoarthristis,Varicose veins,0.0,
+Paralysis (brain hemorrhage),Pneumonia,0.0,
+Pneumonia,Urinary tract infection,0.0,
+(vertigo) Paroymsal Positional Vertigo,Impetigo,0.0,
+(vertigo) Paroymsal Positional Vertigo,Hypothyroidism,0.0,
+Paralysis (brain hemorrhage),Psoriasis,0.0,
+Paralysis (brain hemorrhage),Urinary tract infection,0.0,
+Cervical spondylosis,Chronic cholestasis,0.0,
+Cervical spondylosis,Common Cold,0.0,
+Dengue,Urinary tract infection,0.0,
+Diabetes,Dimorphic hemmorhoids(piles),0.0,
+Diabetes,Drug Reaction,0.0,
+Diabetes,Fungal infection,0.0,
+Diabetes,GERD,0.0,
+Diabetes,Gastroenteritis,0.0,
+Diabetes,Heart attack,0.0,
+Chicken pox,Dimorphic hemmorhoids(piles),0.0,
+Chicken pox,GERD,0.0,
+Chicken pox,Gastroenteritis,0.0,
+Chicken pox,Heart attack,0.0,
+Chronic cholestasis,Migraine,0.0,
+Cervical spondylosis,Impetigo,0.0,
+Chicken pox,Osteoarthristis,0.0,
+Chicken pox,Urinary tract infection,0.0,
+Common Cold,Osteoarthristis,0.0,
+Common Cold,Peptic ulcer diseae,0.0,
+Common Cold,Psoriasis,0.0,
+Common Cold,Urinary tract infection,0.0,
+Dengue,Dimorphic hemmorhoids(piles),0.0,
+Common Cold,Dimorphic hemmorhoids(piles),0.0,
+Common Cold,Drug Reaction,0.0,
+Chronic cholestasis,Dimorphic hemmorhoids(piles),0.0,
+Chronic cholestasis,Hypertension,0.0,
+Chronic cholestasis,Hyperthyroidism,0.0,
+Cervical spondylosis,Hypoglycemia,0.0,
+Gastroenteritis,Pneumonia,0.0,
+Gastroenteritis,Psoriasis,0.0,
+GERD,Osteoarthristis,0.0,
+GERD,Psoriasis,0.0,
+GERD,Urinary tract infection,0.0,
+GERD,Varicose veins,0.0,
+Gastroenteritis,Hepatitis B,0.0,
+Gastroenteritis,Hepatitis C,0.0,
+Fungal infection,Typhoid,0.0,
+Fungal infection,Urinary tract infection,0.0,
+Fungal infection,Varicose veins,0.0,
+Arthritis,Paralysis (brain hemorrhage),0.0,
+Arthritis,Peptic ulcer diseae,0.0,
+Dimorphic hemmorhoids(piles),Hypoglycemia,0.0,
+Arthritis,Psoriasis,0.0,
+Arthritis,Tuberculosis,0.0,
+Arthritis,Typhoid,0.0,
+Arthritis,Urinary tract infection,0.0,
+Arthritis,Varicose veins,0.0,
+Arthritis,hepatitis A,0.0,
+Bronchial Asthma,Cervical spondylosis,0.0,
+Bronchial Asthma,Chronic cholestasis,0.0,
+Arthritis,Diabetes,0.0,
+Arthritis,Dimorphic hemmorhoids(piles),0.0,
+Arthritis,Drug Reaction,0.0,
+Fungal infection,hepatitis A,0.0,
+GERD,Hepatitis B,0.0,
+Arthritis,Pneumonia,0.0,
+Gastroenteritis,Urinary tract infection,0.0,
+Gastroenteritis,Varicose veins,0.0,
+Heart attack,Hepatitis B,0.0,
+Heart attack,Hepatitis C,0.0,
+Heart attack,Hypothyroidism,0.0,
+Heart attack,Impetigo,0.0,
+Pneumonia,Psoriasis,0.0,
+Heart attack,Osteoarthristis,0.0,
+Gastroenteritis,Hypertension,0.0,
+Arthritis,Fungal infection,0.0,
+Arthritis,GERD,0.0,
+Arthritis,Gastroenteritis,0.0,
+Arthritis,Heart attack,0.0,
+Gastroenteritis,Osteoarthristis,0.0,
+Arthritis,Hepatitis C,0.0,
+Arthritis,Hepatitis D,0.0,
+Arthritis,Hepatitis E,0.0,
+Arthritis,Hypertension,0.0,
+Arthritis,Hypoglycemia,0.0,
+Arthritis,Hypothyroidism,0.0,
+Arthritis,Impetigo,0.0,
+Allergy,Osteoarthristis,0.0,
+Allergy,Paralysis (brain hemorrhage),0.0,
+Allergy,Peptic ulcer diseae,0.0,
+Gastroenteritis,Hypothyroidism,0.0,
+Gastroenteritis,Impetigo,0.0,
+Gastroenteritis,Migraine,0.0,
+Arthritis,Hepatitis B,0.0,
+Drug Reaction,Typhoid,0.0,
+Drug Reaction,Varicose veins,0.0,
+Drug Reaction,hepatitis A,0.0,
+Fungal infection,GERD,0.0,
+Fungal infection,Gastroenteritis,0.0,
+Fungal infection,Heart attack,0.0,
+Fungal infection,Hepatitis C,0.0,
+Dimorphic hemmorhoids(piles),hepatitis A,0.0,
+Bronchial Asthma,Migraine,0.0,
+Bronchial Asthma,Osteoarthristis,0.0,
+Bronchial Asthma,Paralysis (brain hemorrhage),0.0,
+Bronchial Asthma,Peptic ulcer diseae,0.0,
+Bronchial Asthma,Psoriasis,0.0,
+GERD,Hepatitis C,0.0,
+Bronchial Asthma,hepatitis A,0.0,
+Cervical spondylosis,Chicken pox,0.0,
+Drug Reaction,Gastroenteritis,0.0,
+Drug Reaction,Heart attack,0.0,
+Drug Reaction,Hepatitis C,0.0,
+Drug Reaction,Hepatitis D,0.0,
+Drug Reaction,Hepatitis E,0.0,
+Drug Reaction,Hypertension,0.0,
+Drug Reaction,Hyperthyroidism,0.0,
+Drug Reaction,Hypoglycemia,0.0,
+Drug Reaction,Hypothyroidism,0.0,
+Drug Reaction,Malaria,0.0,
+Dimorphic hemmorhoids(piles),Hyperthyroidism,0.0,
+Bronchial Asthma,Urinary tract infection,0.0,
+GERD,Hyperthyroidism,0.0,
+GERD,Hypothyroidism,0.0,
+GERD,Impetigo,0.0,
+Fungal infection,Hepatitis D,0.0,
+Fungal infection,Hepatitis E,0.0,
+Fungal infection,Hypertension,0.0,
+Bronchial Asthma,Dimorphic hemmorhoids(piles),0.0,
+Bronchial Asthma,Drug Reaction,0.0,
+Bronchial Asthma,Fungal infection,0.0,
+Bronchial Asthma,Gastroenteritis,0.0,
+Bronchial Asthma,Hypertension,0.0,
+Arthritis,Jaundice,0.0,
+Arthritis,Malaria,0.0,
+Drug Reaction,Tuberculosis,0.0,
+Fungal infection,Hypoglycemia,0.0,
+Fungal infection,Hypothyroidism,0.0,
+Fungal infection,Malaria,0.0,
+Fungal infection,Migraine,0.0,
+Fungal infection,Osteoarthristis,0.0,
+Fungal infection,Paralysis (brain hemorrhage),0.0,
+Fungal infection,Peptic ulcer diseae,0.0,
+Fungal infection,Pneumonia,0.0,
+Fungal infection,Tuberculosis,0.0,
+Drug Reaction,Migraine,0.0,
+Drug Reaction,Osteoarthristis,0.0,
+Drug Reaction,Paralysis (brain hemorrhage),0.0,
+Drug Reaction,Peptic ulcer diseae,0.0,
+Drug Reaction,Pneumonia,0.0,
+Fungal infection,Hyperthyroidism,0.0,

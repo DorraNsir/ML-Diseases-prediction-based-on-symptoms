@@ -1,0 +1,35 @@
+setting,Model,strategy,training rows / fold,CV accuracy,CV macro F1,CV macro F1 std,Δ macro F1 vs none,Δ std,folds better / equal / worse,verdict,best parameters
+tuned (equal budget),Decision Tree,none,182.25,0.69615,0.63111,0.04055,0.0,0.0,0 / 20 / 0,reference,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 2}"
+tuned (equal budget),Decision Tree,class_weight,182.25,0.67893,0.61236,0.05764,-0.01875,0.06428,8 / 0 / 12,harmful,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 2}"
+tuned (equal budget),Decision Tree,random_undersampling,123.0,0.7291,0.67703,0.04785,0.04593,0.0518,16 / 0 / 4,beneficial,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 2}"
+tuned (equal budget),Decision Tree,random_oversampling,246.0,0.68963,0.62149,0.04462,-0.00962,0.04685,8 / 0 / 12,no meaningful change,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 1}"
+tuned (equal budget),Decision Tree,smoten,246.0,0.6888,0.62253,0.04523,-0.00858,0.04705,8 / 0 / 12,no meaningful change,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 2}"
+tuned (equal budget),KNN,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference,"{'metric': 'euclidean', 'n_neighbors': 1, 'weights': 'uniform'}"
+tuned (equal budget),KNN,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'metric': 'euclidean', 'n_neighbors': 3, 'weights': 'uniform'}"
+tuned (equal budget),KNN,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'metric': 'euclidean', 'n_neighbors': 3, 'weights': 'uniform'}"
+tuned (equal budget),KNN,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'metric': 'euclidean', 'n_neighbors': 1, 'weights': 'uniform'}"
+tuned (equal budget),SVM,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference,"{'C': 1, 'kernel': 'linear'}"
+tuned (equal budget),SVM,class_weight,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'C': 0.1, 'kernel': 'linear'}"
+tuned (equal budget),SVM,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'C': 0.01, 'kernel': 'linear'}"
+tuned (equal budget),SVM,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'C': 0.01, 'kernel': 'linear'}"
+tuned (equal budget),SVM,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'C': 0.01, 'kernel': 'linear'}"
+tuned (equal budget),Random Forest,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference,"{'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 200}"
+tuned (equal budget),Random Forest,class_weight,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 200}"
+tuned (equal budget),Random Forest,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 200}"
+tuned (equal budget),Random Forest,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'max_depth': 20, 'max_features': 'sqrt', 'n_estimators': 200}"
+tuned (equal budget),Random Forest,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 200}"
+tuned (equal budget),Bernoulli NB,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference,"{'alpha': 0.01, 'fit_prior': True}"
+tuned (equal budget),Bernoulli NB,class_weight,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'alpha': 0.01, 'fit_prior': True}"
+tuned (equal budget),Bernoulli NB,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'alpha': 0.01, 'fit_prior': True}"
+tuned (equal budget),Bernoulli NB,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'alpha': 0.01, 'fit_prior': True}"
+tuned (equal budget),Bernoulli NB,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,"{'alpha': 0.01, 'fit_prior': True}"
+tuned (equal budget),Logistic Regression,none,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,reference,{'C': 1}
+tuned (equal budget),Logistic Regression,class_weight,182.25,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,{'C': 0.1}
+tuned (equal budget),Logistic Regression,random_undersampling,123.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,{'C': 1}
+tuned (equal budget),Logistic Regression,random_oversampling,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,{'C': 0.1}
+tuned (equal budget),Logistic Regression,smoten,246.0,1.0,1.0,0.0,0.0,0.0,0 / 20 / 0,no meaningful change,{'C': 0.1}
+tuned (equal budget),XGBoost,none,182.25,0.86493,0.81238,0.05162,0.0,0.0,0 / 20 / 0,reference,"{'learning_rate': 0.3, 'max_depth': 3, 'min_child_weight': 1, 'n_estimators': 100}"
+tuned (equal budget),XGBoost,class_weight,182.25,0.92755,0.89902,0.03029,0.08665,0.04079,20 / 0 / 0,beneficial,"{'learning_rate': 0.3, 'max_depth': 3, 'min_child_weight': 1, 'n_estimators': 100}"
+tuned (equal budget),XGBoost,random_undersampling,123.0,0.85926,0.80189,0.04885,-0.01048,0.06487,9 / 0 / 11,harmful,"{'learning_rate': 0.3, 'max_depth': 3, 'min_child_weight': 1, 'n_estimators': 100}"
+tuned (equal budget),XGBoost,random_oversampling,246.0,0.90613,0.87533,0.03287,0.06295,0.04666,18 / 0 / 2,beneficial,"{'learning_rate': 0.3, 'max_depth': 6, 'min_child_weight': 1, 'n_estimators': 100}"
+tuned (equal budget),XGBoost,smoten,246.0,0.92753,0.90386,0.04419,0.09148,0.03705,20 / 0 / 0,beneficial,"{'learning_rate': 0.3, 'max_depth': 6, 'min_child_weight': 1, 'n_estimators': 100}"

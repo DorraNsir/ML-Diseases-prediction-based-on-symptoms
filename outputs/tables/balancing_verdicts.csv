@@ -1,0 +1,10 @@
+setting,default hyperparameters,default hyperparameters,default hyperparameters,default hyperparameters,tuned (equal budget),tuned (equal budget),tuned (equal budget),tuned (equal budget)
+strategy,class_weight,random_oversampling,random_undersampling,smoten,class_weight,random_oversampling,random_undersampling,smoten
+Model,,,,,,,,
+Decision Tree,harmful,no meaningful change,beneficial,no meaningful change,harmful,no meaningful change,beneficial,no meaningful change
+KNN,n/a,no meaningful change,no meaningful change,no meaningful change,n/a,no meaningful change,no meaningful change,no meaningful change
+SVM,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change
+Random Forest,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change
+Bernoulli NB,beneficial,beneficial,beneficial,beneficial,no meaningful change,no meaningful change,no meaningful change,no meaningful change
+Logistic Regression,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change,no meaningful change
+XGBoost,beneficial,beneficial,no meaningful change,beneficial,beneficial,beneficial,harmful,beneficial

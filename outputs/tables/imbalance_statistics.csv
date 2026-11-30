@@ -1,0 +1,4 @@
+,records,classes K,min n_k,max n_k,mean n_k,IR = max/min,coefficient of variation,Pielou evenness J
+after deduplication,304.0,41.0,5.0,10.0,7.41,2.0,0.227,0.9929
+training set (80 %),243.0,41.0,4.0,8.0,5.93,2.0,0.212,0.9938
+CV training fold (worst of 20),182.0,41.0,3.0,6.0,4.44,2.0,0.223,0.9933

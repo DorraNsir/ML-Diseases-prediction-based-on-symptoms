@@ -1,0 +1,10 @@
+setting,default hyperparameters,default hyperparameters,default hyperparameters,default hyperparameters,tuned (equal budget),tuned (equal budget),tuned (equal budget),tuned (equal budget)
+strategy,class_weight,random_oversampling,random_undersampling,smoten,class_weight,random_oversampling,random_undersampling,smoten
+Model,,,,,,,,
+Decision Tree,-0.0154,-0.0047,0.0502,-0.0038,-0.0187,-0.0096,0.0459,-0.0086
+KNN,,0.0,0.0,0.0,,0.0,0.0,0.0
+SVM,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Random Forest,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Bernoulli NB,0.1658,0.1658,0.1658,0.1658,0.0,0.0,0.0,0.0
+Logistic Regression,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+XGBoost,0.0915,0.0691,-0.0065,0.0893,0.0866,0.0629,-0.0105,0.0915

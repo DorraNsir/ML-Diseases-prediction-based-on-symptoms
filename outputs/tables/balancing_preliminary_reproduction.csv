@@ -1,0 +1,13 @@
+Model,strategy,preliminary,reproduced,difference
+Decision Tree,none,0.6262,0.6262,0.0
+Decision Tree,class_weight,0.6108,0.6108,0.0
+Decision Tree,random_oversampling,0.6217,0.6215,-0.0002
+Decision Tree,random_undersampling,0.7118,0.6764,-0.0354
+"XGBoost (100, depth 3, lr 0.3)",none,0.8123,0.8124,0.0001
+"XGBoost (100, depth 3, lr 0.3)",class_weight,0.899,0.899,0.0
+"XGBoost (100, depth 3, lr 0.3)",random_oversampling,0.881,0.875,-0.006
+"XGBoost (100, depth 3, lr 0.3)",random_undersampling,0.8156,0.8019,-0.0137
+Bernoulli NB (alpha=1),none,0.8342,0.8342,0.0
+Bernoulli NB (alpha=1),class_weight,1.0,1.0,0.0
+Bernoulli NB (alpha=1),random_oversampling,1.0,1.0,0.0
+Bernoulli NB (alpha=1),random_undersampling,1.0,1.0,0.0

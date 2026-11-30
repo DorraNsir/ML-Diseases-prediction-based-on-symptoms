@@ -1,0 +1,8 @@
+Model,class_weight tuned in Step 10,value selected in Step 10,has class_weight parameter,fit accepts sample_weight
+Decision Tree,False,-,True,True
+KNN,False,-,False,False
+SVM,False,-,True,True
+Random Forest,True,None,True,True
+Bernoulli NB,False,-,False,True
+Logistic Regression,True,balanced,True,True
+XGBoost,False,-,False,True

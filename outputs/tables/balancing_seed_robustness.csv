@@ -1,0 +1,5 @@
+Model,strategy,verdict with seed 0,mean Δ over 10 seeds,min Δ,max Δ,seeds 'beneficial',seeds 'harmful',seeds 'no meaningful change'
+Decision Tree,random_undersampling,beneficial,0.05235,0.03884,0.06905,10,0,0
+XGBoost,random_undersampling,harmful,-0.0001,-0.02048,0.01708,1,2,7
+XGBoost,random_oversampling,beneficial,0.06972,0.06381,0.07441,10,0,0
+XGBoost,smoten,beneficial,0.09148,0.09148,0.09148,10,0,0

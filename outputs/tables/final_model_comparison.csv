@@ -1,0 +1,10 @@
+Model,CV Accuracy,CV Macro F1,CV Macro F1 std,Test accuracy,Test macro precision,Test macro recall,Test macro F1,Test weighted F1,Best Parameters
+KNN,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,"{'metric': 'euclidean', 'n_neighbors': 1, 'weights': 'uniform'}"
+SVM,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,"{'C': 1, 'kernel': 'linear'}"
+Random Forest,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,"{'class_weight': None, 'max_depth': None, 'max_features': 'sqrt', 'n_estimators': 200}"
+Bernoulli NB,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,"{'alpha': 0.01, 'fit_prior': True}"
+Logistic Regression,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,"{'C': 0.1, 'class_weight': 'balanced'}"
+XGBoost,0.864931693989071,0.8123780487804877,0.0516241717550273,0.9180327868852459,0.8821138211382114,0.9024390243902439,0.8813008130081301,0.9060109289617486,"{'learning_rate': 0.3, 'max_depth': 3, 'min_child_weight': 1, 'n_estimators': 100}"
+Decision Tree,0.6961475409836064,0.6311096356218308,0.04055418038293134,0.6721311475409836,0.5609756097560976,0.5853658536585366,0.5460141484531729,0.6408416719892129,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 2}"
+Baseline (stratified random),0.0205,0.0157,0.0152,0.01639344262295082,0.006097560975609756,0.012195121951219513,0.008130081300813007,0.01092896174863388,-
+Baseline (most frequent),0.0329,0.0016,0.0,0.03278688524590164,0.0007996801279488205,0.024390243902439025,0.001548586914440573,0.0020817069997397866,-

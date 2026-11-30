@@ -1,0 +1,11 @@
+,value
+records before cleaning,4920
+exact duplicate rows (raw text),4616
+exact duplicate rows (after normalisation),4616
+additional duplicates found only as symptom sets (order differs),0
+total duplicates removed,4616
+duplicate percentage,93.82%
+records with a symptom repeated inside the row,0
+symptom sets with conflicting disease labels,0
+records after cleaning,304
+disease classes remaining,41

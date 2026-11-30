@@ -1,0 +1,42 @@
+Disease,raw rows,unique rows
+AIDS,120,5
+Acne,120,5
+Allergy,120,5
+Fungal infection,120,5
+Heart attack,120,5
+Gastroenteritis,120,5
+Urinary tract infection,120,5
+Paralysis (brain hemorrhage),120,5
+Impetigo,120,6
+Hypertension,120,6
+Dimorphic hemmorhoids(piles),120,6
+Arthritis,120,6
+Cervical spondylosis,120,6
+Drug Reaction,120,6
+(vertigo) Paroymsal Positional Vertigo,120,7
+Bronchial Asthma,120,7
+Osteoarthristis,120,7
+Psoriasis,120,7
+GERD,120,7
+Hepatitis C,120,7
+Peptic ulcer diseae,120,7
+Alcoholic hepatitis,120,8
+Hypothyroidism,120,8
+Malaria,120,8
+Chronic cholestasis,120,8
+Varicose veins,120,8
+Hepatitis B,120,9
+Hypoglycemia,120,9
+Jaundice,120,9
+Hyperthyroidism,120,9
+Diabetes,120,9
+Common Cold,120,9
+hepatitis A,120,9
+Pneumonia,120,9
+Typhoid,120,9
+Tuberculosis,120,9
+Hepatitis E,120,9
+Hepatitis D,120,10
+Dengue,120,10
+Chicken pox,120,10
+Migraine,120,10

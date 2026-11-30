@@ -1,0 +1,42 @@
+,OOF recall (train),test recall,train records
+(vertigo) Paroymsal Positional Vertigo,1.0,1.0,6
+AIDS,1.0,1.0,4
+Acne,1.0,1.0,4
+Alcoholic hepatitis,1.0,1.0,6
+Allergy,1.0,1.0,4
+Arthritis,1.0,1.0,5
+Bronchial Asthma,1.0,1.0,6
+Cervical spondylosis,1.0,1.0,5
+Chicken pox,1.0,1.0,8
+Chronic cholestasis,1.0,1.0,6
+Common Cold,1.0,1.0,7
+Dengue,1.0,1.0,8
+Diabetes,1.0,1.0,7
+Dimorphic hemmorhoids(piles),1.0,1.0,5
+Drug Reaction,1.0,1.0,5
+Fungal infection,1.0,1.0,4
+GERD,1.0,1.0,6
+Gastroenteritis,1.0,1.0,4
+Heart attack,1.0,1.0,4
+Hepatitis B,1.0,1.0,7
+Hepatitis C,1.0,1.0,6
+Hepatitis D,1.0,1.0,8
+Hepatitis E,1.0,1.0,7
+Hypertension,1.0,1.0,5
+Hyperthyroidism,1.0,1.0,7
+Hypoglycemia,1.0,1.0,7
+Hypothyroidism,1.0,1.0,6
+Impetigo,1.0,1.0,5
+Jaundice,1.0,1.0,7
+Malaria,1.0,1.0,6
+Migraine,1.0,1.0,8
+Osteoarthristis,1.0,1.0,6
+Paralysis (brain hemorrhage),1.0,1.0,4
+Peptic ulcer diseae,1.0,1.0,6
+Pneumonia,1.0,1.0,7
+Psoriasis,1.0,1.0,6
+Tuberculosis,1.0,1.0,7
+Typhoid,1.0,1.0,7
+Urinary tract infection,1.0,1.0,4
+Varicose veins,1.0,1.0,6
+hepatitis A,1.0,1.0,7

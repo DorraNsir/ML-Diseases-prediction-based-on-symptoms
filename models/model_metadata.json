@@ -1,0 +1,17 @@
+{
+  "selected_model": "Bernoulli NB",
+  "best_parameters": "{'alpha': 0.01, 'fit_prior': True}",
+  "selection_rule": "highest CV macro F1; ties (<0.005) -> CV accuracy, CV std, simplicity",
+  "cv_protocol": "4-fold stratified CV repeated 5 times (20 fits)",
+  "cv_macro_f1": 1.0,
+  "cv_accuracy": 1.0,
+  "test_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "n_train": 243,
+  "n_test": 61,
+  "n_features": 131,
+  "random_seed": 0,
+  "sklearn_version": "1.9.1",
+  "xgboost_version": "3.4.1",
+  "python_version": "3.14.4"
+}
